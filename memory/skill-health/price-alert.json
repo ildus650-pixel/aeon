@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-11-28T09:30:00Z",
-  "quality_score": 4,
-  "assessment": "Substantive and well-structured price alert for WBTC with verifiable data points, clean no-change report, and proper logging.",
+  "last_analyzed": "2026-11-28T17:46:22Z",
+  "quality_score": 5,
+  "assessment": "Excellent - substantive, well-sourced, actionable",
   "flags": [],
-  "avg_score": 3.83,
+  "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-16",
-      "score": 4,
-      "ts": "2026-11-16T02:02:58Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-17",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-28",
       "score": 4,
       "ts": "2026-11-28T09:30:00Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-11-28",
+      "score": 5,
+      "ts": "2026-11-28T17:46:22Z",
       "harness": "claude"
     }
   ]

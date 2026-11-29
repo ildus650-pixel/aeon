@@ -12,7 +12,7 @@
     "last_error": "service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\"},\"modelUsage\":{\"openrouter/free\":{\"inputTo"
   },
   "price-alert": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_success": "2026-11-29T03:59:22Z",
     "total_runs": 307,
     "total_successes": 229,
@@ -20,7 +20,7 @@
     "consecutive_failures": 1,
     "success_rate": 0.75,
     "last_quality_score": 3,
-    "last_dispatch": "2026-11-29T12:37:55Z",
+    "last_dispatch": "2026-11-29T20:54:59Z",
     "last_failed": "2026-11-29T12:52:16Z",
     "last_error": "3ab426\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
@@ -29,8 +29,8 @@
     "last_status": "dispatched"
   },
   "github-monitor": {
-    "last_dispatch": "2026-11-29T12:37:55Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-11-29T20:54:59Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-28T09:27:53Z",
     "total_runs": 86,
     "total_successes": 63,
@@ -42,8 +42,8 @@
     "last_error": "677933\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "token-movers": {
-    "last_dispatch": "2026-11-28T17:42:03Z",
-    "last_status": "success",
+    "last_dispatch": "2026-11-29T20:54:59Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-28T17:55:02Z",
     "total_runs": 108,
     "total_successes": 59,
@@ -55,8 +55,8 @@
     "last_error": "nge_percentage_24h_in_currency // 0),\\n    pct_7d: (.price_change_percentage_7d_in_currency // 0),\\n    volume: .total_volume,\\n    mcap: .market_cap\\n  })\\n  | {winners: (sort_by(-.pct_24h) | .[0:10]"
   },
   "digest": {
-    "last_dispatch": "2026-11-29T12:37:55Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-11-29T20:54:59Z",
+    "last_status": "dispatched",
     "last_failed": "2026-11-29T12:51:18Z",
     "total_runs": 133,
     "total_successes": 58,
@@ -68,8 +68,8 @@
     "last_quality_score": 4
   },
   "skill-repair": {
-    "last_dispatch": "2026-11-29T12:37:55Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-11-29T20:54:59Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-21T02:50:22Z",
     "total_runs": 91,
     "total_successes": 35,

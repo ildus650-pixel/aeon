@@ -1,1 +1,1 @@
-ℹ️ [Aeon] Priority Brief — 2026-11-28
+HEARTBEAT_BRIEF sent — 3 focus items ranked (OpenRouter credits, ambient heartbeat restore, PR #27/#26 merge); 5 stuck items noted (github-monitor PR query, XAI_API_KEY, digest, 10 skill-repair PRs pending, stale status page)

@@ -1,24 +1,17 @@
-*Priority Brief — 2026-10-20*
+*Priority Brief — 2026-11-29*
 
 *Focus today*
-1. Restore ambient heartbeat on the 08:00 cron — why now: P0 checks and status page dark since 10-14; fleet issues unobserved
-2. Buy $10+ OpenRouter credits — why now: free cap exhausted 72/50, zero gateway headroom today
-3. Merge PR #27 + #26 — why now: cut quota burn now while credits purchase is processed
+
+1. Buy OpenRouter credits — lifts free tier 50→1000 req/day, fixes 33-46% fleet-wide failure rates
+2. Restore ambient heartbeat cron — P0/P1 checks dark since 2026-10-14, fleet health invisible
+3. Merge PR #27 + #26 — quota trims (price-alert 2-hourly, token-movers rate-limit fix)
 
 *Since yesterday*
-- github-monitor: 10-19 14:27 dispatch never reported back (23h; last success 10-18 09:45) — stuck 🕸; a fresh dispatch has been in flight since 12:56 today
-- price-alert: ATH $82,901.12 held, no new gates; quiet since the 10-19 14:43 alert
-- digest: X-signal layer still down — http-400 because XAI_API_KEY is absent from repo secrets; RSS fallback carried 5 headlines
-- OpenRouter free cap: 72 used of 50, 0 remaining — the fleet ran with no working LLM path today
+
+- **What moved:** OpenRouter quota exhaustion root-caused, heartbeat briefly restored (2026-11-19), PR #27/#26 opened to reduce quota consumption
+- **Stuck:** github-monitor PR query scope error persists (10 skill-repair PRs pending, oldest 10d), XAI_API_KEY unusable, digest 44% success rate with 3 consecutive failures
+- **Running today:** github-monitor at 9 AM, token-movers at 12 PM, digest at 2 PM, price-alert hourly, skill-repair on consecutive_failures
 
 *Watch*
-- OpenRouter free tier: under $10 lifetime credits = 50 req/day; $10+ = 1,000 req/day, permanent — one-time $10 clears ISS-8 and ISS-11 at the root
-- GLM (primary gateway) returning code 1305 overload — with OpenRouter at 0, both legs are degraded simultaneously
 
-*Running today*
-- heartbeat @ 08:00 UTC
-- github-monitor @ 09:00 UTC
-- price-alert @ hourly (00 minutes)
-- token-movers @ 12:00 UTC
-- digest @ 14:00 UTC
-- skill-repair @ reactive
+WebSearch and CoinGecko hitting 529 overload — RSS/Atom feeds now primary source class; digest returns partial data when endpoints fail

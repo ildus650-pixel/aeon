@@ -1,22 +1,30 @@
+**Step 9 complete.** No gates fired → no notification sent.
+
+---
+
 ## Summary
 
-**price-alert skill executed successfully** for 2026-11-29.
+**Skill executed:** `price-alert` (2026-11-30 run)
 
-### What happened
+**Actions performed:**
+1. **Parsed var** — empty → `MODE=execute`, `TARGETS=()`
+2. **Resolved tracked token** — MEMORY.md → WBTC `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599` on `ethereum` — matches state file, no token change
+3. **Fetched price** via DexScreener (keyless public API) — deepest ethereum pool: $39.44M liquidity
+   - `CURRENT_PRICE` = **$60,257.58**
+   - `H1_CHANGE_PCT` = **+0.76%**
+   - `H24_CHANGE_PCT` = **+1.23%**
+4. **Evaluated gates:**
+   - **ATH gate**: prior ATH $67,957.69 (2026-11-14) — current is lower → `[UNCHANGED]`
+   - **Sharp-move gate**: `abs(0.76%)` < 20% → `QUIET`
+   - **Target gates**: no targets configured → skipped
+5. **Persisted state** atomically — updated `last_run_at` to `2026-11-30T02:42:37Z`, rolling `.bak` preserved, `jq empty` validation passed
+6. **Logged** to `memory/logs/2026-11-30.md`
 
-- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
-- **Current price**: $59,368.16
-- **Price change**: +0.07% in 1h, -1.11% in 24h
-- **ATH**: $67,957.69 (unchanged since 2026-11-14)
-- **Sharp-move gate**: Quiet (0.07% < 20% threshold)
-- **Target gate**: No targets configured
+**Files modified:**
+- `memory/topics/price-alert-state.json` — `last_run_at` updated
+- `memory/topics/price-alert-state.json.bak` — rolling backup refreshed
+- `memory/logs/2026-11-30.md` — created with run log block
 
-### Files created/modified
+**Notifications sent:** 0 (verdict `PRICE_ALERT_OK`)
 
-- **memory/topics/price-alert-state.json**: Updated `last_run_at` to `2026-11-29T00:00:00Z`
-- **memory/logs/2026-11-29.md**: Added price-alert log entry with status `PRICE_ALERT_OK`
-- **memory/MEMORY.md**: Added price-alert entry to "Today's Activity" section
-
-### Status
-
-All gates quiet — no notifications sent. The price is below the ATH and no operator targets are configured, so this is a normal calm day.
+**Follow-up:** None — next scheduled run will re-evaluate.

@@ -99,6 +99,8 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [github-monitor (2026-09-28)](memory/logs/2026-09-28.md) — 1 repo scanned, 1 issue logged
 - [github-monitor (2026-10-05)](memory/logs/2026-10-05.md) — 1 repo scanned, no alerts
 
+- [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
+
 ## Today's Activity- [price-alert (2026-11-29)](memory/logs/2026-11-29.md) — WBTC current: $5.936816e4 | 1h: +0.07% | 24h: -1.11%; ATH unchanged, no gates fired
 
 - [token-movers (2026-11-28)](memory/logs/2026-11-28.md) — Global CoinGecko scan: Quiet tape — 2/6 green (33%), PORTAL extreme microcap pump (24h +216%, PUMP-RISK), HYPE strong trending move

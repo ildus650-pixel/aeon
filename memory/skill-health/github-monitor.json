@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-11-28T09:27:51Z",
-  "quality_score": 4,
-  "assessment": "Solid, signal-focused monitoring output that correctly interprets silence as the intended signal. Clear structure, verifiable results, and well-aligned with the 'surface signal early' priority.",
+  "last_analyzed": "2026-12-01T20:07:16Z",
+  "quality_score": 3,
+  "assessment": "Clean scan that surfaced one verifiable PR needing review",
   "flags": [],
-  "avg_score": 3.53,
+  "avg_score": 3.47,
   "history": [
-    {
-      "date": "2026-10-18",
-      "score": 5,
-      "ts": "2026-10-18T09:45:16Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-20",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-28",
       "score": 4,
       "ts": "2026-11-28T09:27:51Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 3,
+      "ts": "2026-12-01T20:07:16Z",
       "harness": "claude"
     }
   ]

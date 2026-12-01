@@ -1,12 +1,14 @@
 ---
-title: skill-repair failing due to OpenRouter free-tier quota exhaustion
+title: OpenRouter free-tier quota exhaustion affecting multiple skills
 severity: High
 category: rate-limit
 status: open
 created: 2026-10-12
 affected_skills:
-  - skill-repair
+  - price-alert
+  - digest
   - heartbeat
+  - skill-repair
   - github-monitor
 ---
 
@@ -86,11 +88,31 @@ The skill-repair skill has failed on 3 consecutive runs (consecutive_failures=3)
 - All gateway providers failed (glm, openrouter) — no failover working
 - Same root cause as ISS-8 (price-alert) and ISS-11 (skill-repair/heartbeat)
 
+## Repair Attempt — 2026-12-01 (digest)
+
+**Attempted**: 0 (operator action required — systemic fleet-level quota issue)
+
+**Reason**: Digest skill has chronic failures with success_rate=0.43 (58/135 runs), consecutive_failures=6, last_failed 2026-11-30T12:29:33Z. Error signature shows OpenRouter free-tier quota exhaustion: `,"openrouter/free":{"input`. This is the same systemic quota issue affecting price-alert, heartbeat, skill-repair, and github-monitor — all share the same ~1000 req/day free-tier budget and fail when exceeded.
+
+**Systemic classification**: This is a fleet-wide quota exhaustion affecting 5 gateway-dependent skills. The fix requires operator action (upgrade OpenRouter tier, add alternate gateway key, or reduce fleet frequency) — not a code change. The rate-limit playbook (backoff/sleep/fallback) does not apply because this is a daily budget exhaustion, not a per-request rate limit.
+
+**Diagnosis**:
+- cron-state: `success_rate: 0.43`, `consecutive_failures: 6`, `last_quality_score: 4`, last_success: 2026-11-28T01:40:53Z
+- Last error: Truncated JSON containing `"openrouter/free"` signature indicating free-tier quota exceeded
+- Recent failed runs: 3 within last 24 hours (2026-11-30T12:15:40Z, 2026-11-30T12:15:48Z, 2026-11-30T02:32:33Z)
+- git history: No code changes to digest since 2026-11-27 (no regression)
+- skill-repair-history: Already documented as systemic OpenRouter free-tier quota issue affecting 5 skills (ISS-11, ISS-8)
+
+**Recommendations**:
+- Operator action required: upgrade OpenRouter tier, add alternate gateway key (Anthropic, Grok, GLM), or reduce fleet frequency
+- Disable affected skills temporarily in aeon.yml if quota cannot be immediately addressed
+- Consider running gateway-dependent skills on non-free tiers to reduce quota pressure
+
 ## Verification
 
 To verify when the issue is resolved:
 1. Wait for OpenRouter free-tier quota to reset (UTC midnight) or operator upgrades tier/adds key
-2. Run skill-repair with `var=github-monitor` after successful run
+2. Run skill-repair with `var=digest` after successful run
 3. Verify cron-state `success_rate` improves to >0.5 and `consecutive_failures` resets to 0
 
 ## Diagnosis Notes

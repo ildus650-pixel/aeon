@@ -317,4 +317,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-29,heartbeat,claude-sonnet-5,167817,4933,644668,0
 2026-11-30,token-movers,claude-sonnet-5,418637,13576,750765,0
 2026-11-30,heartbeat,claude-sonnet-5,465040,4722,390762,0
-2026-12-01,price-alert,claude-sonnet-5,109395,6252,1077526,0
+2026-12-01,skill-repair,claude-sonnet-5,111734,6138,895761,0

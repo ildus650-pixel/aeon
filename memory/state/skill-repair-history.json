@@ -24,10 +24,10 @@
     "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair). skill-repair itself consumes quota and fails with the same 429/quota error. No applicable code-fix playbook for the repair skill itself — requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
   },
   "digest": {
-    "last_repair_at": "2026-09-25T00:00:00Z",
+    "last_repair_at": "2026-12-01T00:00:00Z",
     "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
-    "issue": "ISS-1",
-    "reason": "Systemic gateway outage (529 errors) affecting digest. Requires operator action: infrastructure fix or switch to alternate data source."
+    "issue": "ISS-11",
+    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Chronic failures (success_rate=0.43, consecutive_failures=6). Requires operator action: upgrade tier, reduce fleet frequency, or switch to alternate gateway tier."
   },
   "token-movers": {
     "last_repair_at": "2026-09-25T00:00:00Z",

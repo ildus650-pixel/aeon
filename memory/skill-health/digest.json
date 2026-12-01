@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-11-28T01:40:49Z",
+  "last_analyzed": "2026-12-01T19:58:14Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured security digest with TL;DR, per-item 'why it matters' context, and specific source URLs; plausibly sourced from The Register RSS and aligned to the operator's signal-over-filler priority.",
+  "assessment": "Well-structured, verifiable digest of 3 relevant AI industry/security developments",
   "flags": [],
   "avg_score": 3.6,
   "history": [
-    {
-      "date": "2026-10-19",
-      "score": 4,
-      "ts": "2026-10-19T14:46:59Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-20",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-28",
       "score": 4,
       "ts": "2026-11-28T01:40:49Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 4,
+      "ts": "2026-12-01T19:58:14Z",
       "harness": "claude"
     }
   ]

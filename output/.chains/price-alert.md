@@ -1,26 +1,37 @@
-Perfect! The price-alert skill has completed successfully. Here's the summary:
+Perfect! The price-alert skill has completed successfully. Here's a summary:
+
+---
+
+**Price Alert Skill — Execution Complete**
+
+**Current Token:** WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
+
+**Price Metrics:**
+- Current: $60,685.03
+- 1h change: -0.19%
+- 24h change: +4.33%
+- Pool: https://dexscreener.com/ethereum/0x56534741cd8b152df6d48adf7ac51f75169a83b2
+
+**Gates Evaluated:**
+- ATH: UNCHANGED (current price $60,685.03 < ATH $67,957.69)
+- Sharp-move: QUIET (| -0.19% | < 20% threshold)
+- Targets: NONE (no targets configured)
+
+**Status:** PRICE_ALERT_OK
+
+**Actions Taken:**
+1. Updated state file (last_run_at, ath.observed_at, last_alerts.ath timestamps)
+2. Logged run to memory/logs/2026-12-01.md
+3. No notifications sent (no gates fired)
+
+---
 
 ## Summary
 
-**Skill**: price-alert
+**Completed:**
+- Fetched current WBTC price from DexScreener (deepest liquidity pool on Ethereum with ~$29M)
+- Evaluated all alert gates (ATH, sharp-move, target-crossing)
+- Updated price-alert-state.json with new timestamps
+- Appended log entry to memory/logs/2026-12-01.md
 
-**Token**: WBTC (Wrapped BTC on Ethereum)
-
-**Current Price**: $60,305.08
-- 1h change: +1.62%
-- 24h change: -0.06%
-
-**Gates Evaluated**:
-1. **ATH gate**: No new ATH (current $60,305.08 < ATH $67,957.69) → QUIET
-2. **Sharp-move gate**: No sharp move (1.62% < 20% threshold) → QUIET  
-3. **Target-crossing gate**: No targets set → No evaluation
-
-**Status**: PRICE_ALERT_OK
-
-**Actions Taken**:
-- Updated `memory/topics/price-alert-state.json` with new `last_run_at` timestamp (2026-12-01T02:42:41Z)
-- Created `memory/logs/2026-12-01.md` with run details
-
-**Notifications Sent**: 0 (no gates fired)
-
-The skill completed cleanly with no alerts triggered. No action required.
+**No alerts triggered** — token price is below ATH, no ±20% 1h moves, and no operator targets configured.

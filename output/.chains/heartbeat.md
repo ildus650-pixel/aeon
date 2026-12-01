@@ -1,17 +1,19 @@
-ℹ️ Priority Brief — 2026-11-30
+*Priority Brief — 2026-12-01*
 
-Priority Brief — 2026-11-30
+*Focus today*
+1. **Buy OpenRouter credits** — why now: fixes 33-46% fleet-wide failures (ISS-8/ISS-11 systemic rate limit)
+2. **Merge PR 27 and 26** — why now: both are 2-3 weeks stale (oldest 11d), addresses quota trims for price-alert/token-movers
+3. **Fix github-monitor PR query** — why now: PR query broke on read:org scope, recover resilience after fix was applied yesterday
 
-Focus today
-1. Buy OpenRouter credits — $10 lifts free tier 50→1000 req/day, fixing 33-46% fleet-wide failure rates
-2. Restore ambient heartbeat cron — aeon.yml sets var: "brief"; P0/P1 checks dark since 2026-10-14, status page stale
-3. Merge PRs 27 and 26 — quota trims for price-alert/token-movers; 10 skill-repair PRs open, oldest 10d
+*Since yesterday*
+- github-monitor: failed (2nd consecutive failure, 429 rate limit since 2026-11-20)
+- token-movers: wide risk-off tape — 90/100 top coins red, deep-dive offer sent
+- price-alert: ATH unchanged, no gates fired
+- digest: sent (4/8 items, OpenAI agent test-wallet spend made lead)
 
-Since yesterday
-- Deep-dive offer sent for FF (-3.89%, 7d -12.5%) on token-movers run; momentum fading on negative tape
-- WBTC ATH unchanged at $67,957.69; price-alert quiet on normal run
-
-Running today
+*Running today*
 - token-movers @ 12:00 UTC
 - digest @ 14:00 UTC
 - price-alert @ hourly
+- github-monitor @ 09:00 UTC
+- skill-repair @ reactive (if flags fire)

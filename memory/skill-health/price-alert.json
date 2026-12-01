@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-11-30T02:46:28Z",
-  "quality_score": 5,
-  "assessment": "Excellent execution of a routine monitoring skill — complete, verifiable, well-structured output with specific data points, atomic state persistence, proper logging, and clear summary. No gates fired so no notification was correctly suppressed.",
+  "last_analyzed": "2026-12-01T02:50:10Z",
+  "quality_score": 4,
+  "assessment": "Well-structured, verifiable report with clear gate evaluation logic; state files updated with timestamps; no alerts fired. Output format and content serve the priority of surface-signal-first monitoring.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-18",
-      "score": 4,
-      "ts": "2026-11-18T02:05:08Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-18",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-30",
       "score": 5,
       "ts": "2026-11-30T02:46:28Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 4,
+      "ts": "2026-12-01T02:50:10Z",
       "harness": "claude"
     }
   ]

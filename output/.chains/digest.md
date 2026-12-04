@@ -1,18 +1,15 @@
-*Digest — 2026-12-01*
+*Digest — 2026-12-04*
 
-_TL;DR: US government warns of AI-powered cyberattacks on critical infrastructure; AWS announces Greenlight to prevent rogue AI agents from causing data breaches or financial errors; AI data startup Eon raises $250M at $7B valuation._
+_TL;DR: Major HTTPS sites drop P-256 cryptography as cryptanalysis advances, Lithuania opens 4M sq ft tech campus, Zcash leads broad crypto decline._
 
-1. *AWS announces Greenlight to prevent rogue AI agents from causing data breaches*
-   AWS Greenlight is a new service that uses automated reasoning to enforce rules on AI agents, ensuring they don't transfer money to wrong accounts, expose customer data, or take unauthorized actions. Built on Dogwood policy language, Lean programming language for formal verification, and AWS Context graphs, it runs rules at the tool-call level and can be deployed as a plugin for Claude Code and Codex.
-   Why it matters: Enterprises deploying autonomous AI agents face real risk of massive data breaches or financial errors; this provides deterministic safety guardrails.
-   [https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531](https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531)
+1. *Google, Mozilla drop P-256 by March 2027*
+   Both companies are moving away from the widely used P-256 elliptic curve algorithm due to concerns about cryptanalysis advances. Chrome will show full-page warnings for sites with P-256 certificates that aren't upgraded by March 15, 2027. Mozilla cites intelligence agency disclosures of weaknesses in at least one deployed asymmetric cryptosystem.
+   https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707
 
-2. *CISA warns of numerous AI attacks on US government and critical infrastructure*
-   US Cybersecurity and Infrastructure Security Agency observed and responded to "numerous incidents" where attackers used agentic offensive frameworks like ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to automate different stages of intrusions targeting federal agencies, state/local governments, and critical infrastructure. These tools increase speed and scale of attacks without changing underlying techniques.
-   Why it matters: Government systems are actively under attack from AI-automated frameworks; CISA provides concrete security guidance including limiting internet-facing assets, applying patches, using phishing-resistant MFA, and segmenting networks.
-   [https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752](https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752)
+2. *Lithuania's 4M sq ft tech campus opens*
+   Tech Zity Vilnius officially opened, aiming to become Europe's largest tech campus in a former textile factory. The project reflects Lithuania's scaling tech scene as it moves beyond fintech to broader digital infrastructure and startup hubs.
+   https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/
 
-3. *AI data startup Eon raises $250M at $7B valuation*
-   Eon, which provides synthetic data and AI infrastructure, has reached a $7 billion valuation a year after hitting $4 billion, following a $250M funding round.
-   Why it matters: Signals growing investor confidence in AI infrastructure and synthetic data companies serving enterprise AI workloads.
-   [https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)
+3. *Zcash up 5.58% on broad crypto decline*
+   Bitcoin and Ethereum both dropped nearly 4% as the broader market sold off. Zcash stood out as a top gainer among major cryptocurrencies, contrasting the risk-off tape affecting BTC, ETH, and BNB.
+   https://coinmarketcap.com/currencies/zcash/ (CoinGecko: https://coingecko.com/coins/zcash)

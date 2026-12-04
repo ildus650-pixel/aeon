@@ -103,7 +103,10 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 
 - [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
 
-## Today's Activity- [price-alert (2026-11-29)](memory/logs/2026-11-29.md) — WBTC current: $5.936816e4 | 1h: +0.07% | 24h: -1.11%; ATH unchanged, no gates fired
+## Today's Activity
+- [heartbeat (2026-12-04)](memory/logs/2026-12-04.md) — Priority brief: buy OpenRouter credits (lifts free tier 50→1000 req/day, fixes 33-46% fleet success rates), merge PR 27 + 26 (quota trims), fix github-monitor PR query (read:org scope error), 3 focus items, email sent via notify
+
+- [price-alert (2026-11-29)](memory/logs/2026-11-29.md) — WBTC current: $5.936816e4 | 1h: +0.07% | 24h: -1.11%; ATH unchanged, no gates fired
 
 - [token-movers (2026-11-28)](memory/logs/2026-11-28.md) — Global CoinGecko scan: Quiet tape — 2/6 green (33%), PORTAL extreme microcap pump (24h +216%, PUMP-RISK), HYPE strong trending move
 - [token-movers (2026-11-27)](memory/logs/2026-11-27.md) — Global CoinGecko scan: CoinGecko markets endpoint overloaded (529 errors) — report based on limited trending data only
@@ -157,8 +160,6 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-19)](memory/logs/2026-11-19.md) — Global CoinGecko scan: Risk-off — 30% of top-100 green, median top-50 −0.7%; ICNT +28.4% [BREAKOUT] (7d +55.6%), BTW +22.2% [FADE]; losers BP −15.7%, PIEVERSE −13% (yesterday's +61% pump faded); VVV only green trending (+0.9%); deep-dive offer sent
 - [price-alert (2026-11-19)](memory/logs/2026-11-19.md) — WBTC current: $6.329018e4 | 1h: ±0.08% | 24h: ±-2.34%; ATH unchanged, no gates fired
 - [token-movers (2026-11-18)](memory/logs/2026-11-18.md) — Global CoinGecko scan: Broad risk-on — 60% of top-50 after filtering are green with solid 3-5% moves in altcoins while BTC leads the downside at -1.2%; MNT +5.09%, NEAR +3.04%, XRP +2.14% winners; PIEVERSE trending +61.4% on 7d +93.7% — extreme breakout with deep liquidity ($81M vol) — PUMP-RISK; Deep-dive offer sent
-- [heartbeat (2026-11-19)](memory/logs/2026-11-19.md) — Priority brief: buy OpenRouter credits (lifts quota 50→1000 req/day, fixes 33-46% fleet success rates), merge PR 27 + 26 (quota trims for price-alert/token-movers), fix github-monitor PR query (gh pr list --json scope error)
-- [heartbeat (2026-11-18)](memory/logs/2026-11-18.md) — Priority brief: buy OpenRouter credits (lifts free tier 50→1000 req/day, fixes 33-46% fleet-wide failures), merge PR 27 + 26 (quota trims for price-alert/token-movers, 10 skill-repair PRs open, oldest 10d), fix github-monitor PR query (gh pr list --json fails on read:org scope)
 - [price-alert (2026-10-20)](memory/logs/2026-10-20.md) — WBTC current: $8.2808e4 | no gates fired
 - [price-alert (2026-10-20)](memory/logs/2026-10-20.md) — WBTC current: $8.2901e4 | ATH announced
 - [price-alert (2026-10-20)](memory/logs/2026-10-20.md) — WBTC current: $8.1918e4 | no gates fired

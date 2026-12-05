@@ -105,6 +105,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
 
 ## Today's Activity
+- [price-alert (2026-12-05)](memory/logs/2026-12-05.md) — WBTC current: $4.437633e4 | 1h: -0.27% | 24h: -16.99%; ATH unchanged, no gates fired
 - [heartbeat (2026-12-04)](memory/logs/2026-12-04.md) — Priority brief: buy OpenRouter credits (lifts free tier 50→1000 req/day, fixes 33-46% fleet success rates), merge PR 27 + 26 (quota trims), fix github-monitor PR query (read:org scope error), 3 focus items, email sent via notify
 
 - [price-alert (2026-11-29)](memory/logs/2026-11-29.md) — WBTC current: $5.936816e4 | 1h: +0.07% | 24h: -1.11%; ATH unchanged, no gates fired

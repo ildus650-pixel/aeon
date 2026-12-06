@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-05T01:20:54Z",
+  "last_analyzed": "2026-12-06T16:39:04Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured, useful, and verifiable",
+  "assessment": "Substantive, well-structured, verifiable output; correctly follows the strategy of prioritizing correctness and signal over filler.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-19",
-      "score": 4,
-      "ts": "2026-11-19T08:15:20Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-20",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-05",
       "score": 4,
       "ts": "2026-12-05T01:20:54Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 4,
+      "ts": "2026-12-06T16:39:04Z",
       "harness": "claude"
     }
   ]

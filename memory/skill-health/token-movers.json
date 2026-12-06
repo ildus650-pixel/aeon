@@ -1,19 +1,13 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-05T01:25:28Z",
-  "quality_score": 1,
-  "assessment": "Output is only an interactive placeholder prompting for a ticker; no movers analysis or report was produced.",
+  "last_analyzed": "2026-12-06T23:13:50Z",
+  "quality_score": 3,
+  "assessment": "Acceptable - runs but generic snapshot without verifiable insights or added value",
   "flags": [
-    "empty_output"
+    "unverifiable_claim"
   ],
-  "avg_score": 2.83,
+  "avg_score": 2.8,
   "history": [
-    {
-      "date": "2026-10-17",
-      "score": 4,
-      "ts": "2026-10-17T12:56:36Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-18",
       "score": 2,
@@ -186,6 +180,12 @@
       "date": "2026-12-05",
       "score": 1,
       "ts": "2026-12-05T01:25:28Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 3,
+      "ts": "2026-12-06T23:13:50Z",
       "harness": "claude"
     }
   ]

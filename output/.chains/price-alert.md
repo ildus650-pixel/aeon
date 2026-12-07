@@ -1,16 +1,25 @@
+**Price Alert skill completed successfully.**
+
 ## Summary
 
-**Skill completed successfully.** No price-alert gates fired for WBTC today.
+### Executed Steps
+1. **Parsed var**: MODE=execute, TARGETS=()
+2. **Resolved tracked token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on ethereum
+3. **Fetched current price**: $47,229.43 from deepest liquidity pool (Uniswap v3 USDT, $23.9M liquidity)
+4. **Evaluated gates**:
+   - ATH: No (price 47,229.43 < ATH 67,957.69)
+   - Sharp-move: No (±0.32% in 1h, threshold is ±20%)
+   - Target crossings: N/A (no targets configured)
+5. **Updated state**: Record of this run
+6. **Logged run**: Written to `memory/logs/2026-12-07.md`
 
-**Files created/modified:**
-- `memory/logs/2026-12-06.md` — Updated with run results (status: PRICE_ALERT_OK)
-- `memory/topics/price-alert-state.json` — Updated `last_run_at` timestamp
+### Current Status
+- **WBTC Price**: $47,229.43
+- **1h Change**: -0.32%
+- **24h Change**: +6.86%
+- **ATH**: $67,957.69 (unchanged, last observed 2026-12-01)
 
-**Key findings:**
-- **Current WBTC price:** $46,791.47
-- **1h change:** +0.28% (below 20% threshold)
-- **24h change:** +10.53%
-- **ATH:** $67,957.69 (unchanged — price declined since last ATH)
-- **No target thresholds configured**
+### Notifications
+- **Sent**: 0 (no gates fired)
 
-**No notifications sent** — silent on normal market days as designed.
+The skill completed cleanly with no alerts — normal quiet day for WBTC.

@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-04T18:32:59Z",
+  "last_analyzed": "2026-12-07T15:20:22Z",
   "quality_score": 3,
-  "assessment": "Clean, minimal output that completed the task (1 repo scanned, 0 need action) and flagged the PR issue. No empty or low-quality output, though the run was very brief.",
+  "assessment": "Substantive, verifiable PR intelligence despite write blockage. Clean day for aeonfun/aeon, with two high-priority PRs flagged for review.",
   "flags": [],
-  "avg_score": 3.43,
+  "avg_score": 3.4,
   "history": [
-    {
-      "date": "2026-10-21",
-      "score": 4,
-      "ts": "2026-10-21T09:48:52Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-22",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-04",
       "score": 3,
       "ts": "2026-12-04T18:32:59Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-07",
+      "score": 3,
+      "ts": "2026-12-07T15:20:22Z",
       "harness": "claude"
     }
   ]

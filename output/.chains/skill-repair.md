@@ -1,6 +1,6 @@
-*skill-repair — REPAIR_BLOCKED*
-
+*skill-repair — REPAIR_DIAGNOSED_NO_FIX*
 Target: digest
-Reason: 3 open repair PRs exist (10, 11, 13) — stale, merge conflicts, blocking new repairs
-Status: skill still failing (success_rate=0.42, consecutive_failures=6, last_success=2026-12-04)
-Action needed: Resolve PR conflicts or close stale PRs, then re-dispatch skill-repair
+Root cause: OpenRouter free-tier quota exhaustion (systemic — 1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor)
+Fix: Requires operator action — upgrade OpenRouter tier, add alternate gateway key (Anthropic, Grok, GLM), or reduce fleet frequency
+Issue: ISS-11
+Verify: workflow_dispatch skill=digest (after quota reset or upgrade)

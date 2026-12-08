@@ -1,10 +1,12 @@
 {
   "skill": "skill-repair",
-  "last_analyzed": "2026-12-08T04:36:54Z",
+  "last_analyzed": "2026-12-08T16:00:22Z",
   "quality_score": 3,
-  "assessment": "Acceptable diagnostic output that identifies blocking PRs with clear action items, though brief",
-  "flags": [],
-  "avg_score": 3.74,
+  "assessment": "Diagnosed specific root cause (OpenRouter quota) and provided actionable verification steps, but relied on system-level inference rather than direct evidence and couldn't confirm the issue. Acceptable completeness with no verifiable claims.",
+  "flags": [
+    "rate_limited"
+  ],
+  "avg_score": 3.71,
   "history": [
     {
       "date": "2026-09-21",
@@ -142,6 +144,12 @@
       "date": "2026-12-08",
       "score": 3,
       "ts": "2026-12-08T04:36:54Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-08",
+      "score": 3,
+      "ts": "2026-12-08T16:00:22Z",
       "harness": "claude"
     }
   ]

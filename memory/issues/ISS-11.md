@@ -108,6 +108,29 @@ The skill-repair skill has failed on 3 consecutive runs (consecutive_failures=3)
 - Disable affected skills temporarily in aeon.yml if quota cannot be immediately addressed
 - Consider running gateway-dependent skills on non-free tiers to reduce quota pressure
 
+## Repair Attempt — 2026-12-08 (digest — latest)
+
+**Attempted**: 0 (operator action required — systemic fleet-level quota issue)
+
+**Exit code**: `REPAIR_DIAGNOSED_NO_FIX`
+
+**Reason**: Digest skill has chronic failures with success_rate=0.41 (61/147 runs), consecutive_failures=7, last_failed 2026-12-08T04:36:48Z. Error signature shows OpenRouter free-tier quota exhaustion: truncated JSON containing `"openrouter/free"` signature. This is the same systemic quota issue affecting price-alert, heartbeat, skill-repair, and github-monitor — all share the same ~1000 req/day free-tier budget and fail when exceeded.
+
+**Systemic classification**: This is a fleet-wide quota exhaustion affecting 5 gateway-dependent skills. The fix requires operator action (upgrade OpenRouter tier, add alternate gateway key, or reduce fleet frequency) — not a code change. The rate-limit playbook (backoff/sleep/fallback) does not apply because this is a daily budget exhaustion, not a per-request rate limit.
+
+**Diagnosis**:
+- cron-state: `success_rate: 0.41`, `consecutive_failures: 7`, `last_quality_score: 4`, last_success: 2026-12-04T18:29:14Z
+- Last error: Truncated JSON containing `"openrouter/free"` signature indicating free-tier quota exceeded
+- Recent failed runs: 7 consecutive failures since 2026-12-04T18:29:14Z (last success)
+- git history: No code changes to digest since last success (commit 39932f8 only modified hansa skill, unrelated)
+- skill-repair-history: Already documented as systemic OpenRouter free-tier quota issue affecting 5 skills (ISS-11, ISS-8)
+- Existing PRs: 3 open PRs for digest (#13, #11, #10) from September 2026 — all attempted fixes for rate-limit issues, none resolved the underlying quota exhaustion
+
+**Recommendations**:
+- Operator action required: upgrade OpenRouter tier, add alternate gateway key (Anthropic, Grok, GLM), or reduce fleet frequency
+- Consider running gateway-dependent skills on non-free tiers (e.g., claude-haiku-4-5-20251001) to reduce quota pressure
+- All 5 affected skills (price-alert, digest, heartbeat, skill-repair, github-monitor) will continue to fail until quota is addressed
+
 ## Verification
 
 To verify when the issue is resolved:

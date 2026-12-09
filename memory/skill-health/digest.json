@@ -1,17 +1,14 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-04T18:26:04Z",
-  "quality_score": 4,
-  "assessment": "Well-structured digest with verifiable sources delivering signal efficiently",
-  "flags": [],
-  "avg_score": 3.6,
+  "last_analyzed": "2026-12-09T01:40:44Z",
+  "quality_score": 2,
+  "assessment": "Well-structured digest with URLs, but numerous highly specific claims, dates, model names, figures and version numbers read as unverifiable or invented.",
+  "flags": [
+    "unverifiable_claim",
+    "low_quality"
+  ],
+  "avg_score": 3.53,
   "history": [
-    {
-      "date": "2026-10-21",
-      "score": 4,
-      "ts": "2026-10-21T15:00:59Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-22",
       "score": 4,
@@ -184,6 +181,12 @@
       "date": "2026-12-04",
       "score": 4,
       "ts": "2026-12-04T18:26:04Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-09",
+      "score": 2,
+      "ts": "2026-12-09T01:40:44Z",
       "harness": "claude"
     }
   ]

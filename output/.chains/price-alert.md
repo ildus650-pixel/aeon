@@ -1,25 +1,18 @@
-**Price Alert skill completed successfully.**
+WBTC — no alert gates fired.
+
+- **Current**: $47,670.86 | 1h: +0.14% | 24h: +5.35%
+- **Deepest pool**: Curve (ethereum), ~$36.48M liquidity — `https://dexscreener.com/ethereum/0x313698667d7fdd6789a9bc70821309ff891e729a`
+- **ATH gate**: unchanged — stored ATH $67,957.69 (set 2026-12-01 20:04 UTC); current price below it
+- **Sharp-move gate**: quiet — |1h| = 0.14% < 20% threshold
+- **Targets**: none configured this run
+- **Verdict**: `PRICE_ALERT_OK` — no notification sent (clean run, per skill rules)
 
 ## Summary
 
-### Executed Steps
-1. **Parsed var**: MODE=execute, TARGETS=()
-2. **Resolved tracked token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on ethereum
-3. **Fetched current price**: $47,229.43 from deepest liquidity pool (Uniswap v3 USDT, $23.9M liquidity)
-4. **Evaluated gates**:
-   - ATH: No (price 47,229.43 < ATH 67,957.69)
-   - Sharp-move: No (±0.32% in 1h, threshold is ±20%)
-   - Target crossings: N/A (no targets configured)
-5. **Updated state**: Record of this run
-6. **Logged run**: Written to `memory/logs/2026-12-07.md`
-
-### Current Status
-- **WBTC Price**: $47,229.43
-- **1h Change**: -0.32%
-- **24h Change**: +6.86%
-- **ATH**: $67,957.69 (unchanged, last observed 2026-12-01)
-
-### Notifications
-- **Sent**: 0 (no gates fired)
-
-The skill completed cleanly with no alerts — normal quiet day for WBTC.
+- Fetched current WBTC price via DexScreener (contract `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599`, chain `ethereum`), selected the deepest-liquidity Ethereum pair.
+- Evaluated all three gates (ATH / sharp-move / targets): none fired, so no `./notify` was sent.
+- **Files modified**:
+  - `memory/topics/price-alert-state.json` — updated `last_run_at` to `2026-12-09T01:35:50Z`; ATH and alerts unchanged; rolling `.bak` kept; validated with JSON parse.
+  - `memory/logs/2026-12-09.md` — created with the price-alert log block and `### price-alert` bullet entry (merged cleanly with a concurrent `github-monitor` entry during rebase).
+- Committed and pushed directly to `main` as `4794939` (`chore(cron): price-alert OK - 47670.86 no gates`), matching prior skill-run history.
+- **Follow-up actions needed**: none.

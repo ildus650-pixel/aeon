@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-07T15:20:22Z",
-  "quality_score": 3,
-  "assessment": "Substantive, verifiable PR intelligence despite write blockage. Clean day for aeonfun/aeon, with two high-priority PRs flagged for review.",
+  "last_analyzed": "2026-12-09T01:38:01Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured monitor output with clear findings and appropriate action boundaries.",
   "flags": [],
   "avg_score": 3.4,
   "history": [
-    {
-      "date": "2026-10-22",
-      "score": 4,
-      "ts": "2026-10-22T10:50:41Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-23",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-07",
       "score": 3,
       "ts": "2026-12-07T15:20:22Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-09",
+      "score": 4,
+      "ts": "2026-12-09T01:38:01Z",
       "harness": "claude"
     }
   ]

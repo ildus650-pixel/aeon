@@ -24,10 +24,10 @@
     "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair). skill-repair itself consumes quota and fails with the same 429/quota error. No applicable code-fix playbook for the repair skill itself — requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
   },
   "digest": {
-    "last_repair_at": "2026-12-08T16:00:00Z",
-    "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
+    "last_repair_at": "2026-12-09T01:39:09Z",
+    "exit_code": "REPAIR_BLOCKED",
     "issue": "ISS-11",
-    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Chronic failures (success_rate=0.41, consecutive_failures=7). Requires operator action: upgrade tier, reduce fleet frequency, or switch to alternate gateway tier."
+    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Confirmed in run 48096854477: api_error_status 429 'Rate limit exceeded: free-models-per-day' after both glm and openrouter gateways failed. Chronic failures (success_rate=0.41, consecutive_failures=8). Preflight cooldown: last repair 2026-12-08T16:00:00Z within 24h; 3 stale open digest PRs (#10, #11, #13, mergeable UNKNOWN) also block a new PR. Requires operator action: add OpenRouter credits/upgrade tier or alternate gateway key; close stale duplicate PRs #10/#11/#13."
   },
   "token-movers": {
     "last_repair_at": "2026-09-25T00:00:00Z",

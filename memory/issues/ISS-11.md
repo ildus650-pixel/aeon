@@ -131,6 +131,29 @@ The skill-repair skill has failed on 3 consecutive runs (consecutive_failures=3)
 - Consider running gateway-dependent skills on non-free tiers (e.g., claude-haiku-4-5-20251001) to reduce quota pressure
 - All 5 affected skills (price-alert, digest, heartbeat, skill-repair, github-monitor) will continue to fail until quota is addressed
 
+## Repair Attempt — 2026-12-09 (digest)
+
+**Attempted**: 0 (operator action required — systemic fleet-level quota issue)
+
+**Exit code**: `REPAIR_BLOCKED` (preflight cooldown) / systemic `rate-limit` diagnosed, no fix possible from skill side
+
+**Reason**: Digest skill still failing chronically: success_rate=0.41 (61/148 runs), consecutive_failures=8, last_failed 2026-12-08T16:02:09Z, last_success 2026-12-04T18:29:14Z. Failed runs confirmed in logs: 48096854477 (2026-12-08), 47985329608 (2026-12-08), 47849266110 (2026-12-07), plus run 48205062632 (2026-12-09T01:28:01Z). Error from run 48096854477: `{"is_error":true,"api_error_status":429,"result":"API Error: Request rejected (429) · Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day"}` — both gateways (`glm`, `openrouter`) failed; run executed against `openrouter/free`. This is the same systemic quota exhaustion affecting price-alert, heartbeat, skill-repair, and github-monitor (~1000 req/day shared free-tier budget) — not a digest code defect.
+
+**Preflight/cooldown blockers (why no PR):**
+- `last_repair_at` for digest in `skill-repair-history.json` is 2026-12-08T16:00:00Z — within 24h of this run (2026-12-09T01:39:09Z), so the cooldown applies.
+- Three open stale digest repair PRs exist (#10, #11, #13, from Sept 2026, all "add retry logic for API rate limits (429, 529) with 5-second backoff") — `mergeable: UNKNOWN`, none addressing the underlying daily-quota exhaustion. These also block opening a new `fix/skill-repair-digest-*` PR.
+
+**Regression check**: `git log --since=2026-12-04T18:29:14Z -- skills/digest/SKILL.md aeon.yml scripts/` returns only `981683f chore(cron): skill-repair success` — no digest skill changes. No regression suspect.
+
+**Quality**: `last_quality_score: 4`, `avg_score: 3.6` (trend 4s with occasional 1–2s) — no quality-regression pattern; failures are gateway-side, not output-side.
+
+**Playbook**: `rate-limit` (systemic daily-budget exhaustion) does not apply the backoff/sleep/fallback fixes — the limit is a hard daily free-tier budget, not a per-request throttle. Requires operator action.
+
+**Recommendations**:
+- Operator: add 10 OpenRouter credits (unlocks 1000 free requests/day), upgrade tier, or add an alternate gateway key. Until then all 5 affected skills will keep failing when quota fills.
+- Close or merge the stale duplicate PRs #10, #11, #13 — they add retry-with-5s-backoff against a daily budget (ineffective) and their presence blocks future `skill-repair` runs for digest under the preflight PR-exists check.
+- Consider pinning digest (and other heavy skills) to a non-free tier once a key is available.
+
 ## Verification
 
 To verify when the issue is resolved:

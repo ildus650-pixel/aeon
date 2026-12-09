@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-09T01:38:01Z",
+  "last_analyzed": "2026-12-09T13:43:32Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured monitor output with clear findings and appropriate action boundaries.",
+  "assessment": "Complete, verifiable monitoring run that properly deduped and surfaced meaningful repeat signal",
   "flags": [],
-  "avg_score": 3.4,
+  "avg_score": 3.47,
   "history": [
-    {
-      "date": "2026-10-23",
-      "score": 2,
-      "ts": "2026-10-23T11:35:16Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-24",
       "score": 5,
@@ -184,6 +178,12 @@
       "date": "2026-12-09",
       "score": 4,
       "ts": "2026-12-09T01:38:01Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-09",
+      "score": 4,
+      "ts": "2026-12-09T13:43:32Z",
       "harness": "claude"
     }
   ]

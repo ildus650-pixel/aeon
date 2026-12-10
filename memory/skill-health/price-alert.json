@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-10T04:59:54Z",
+  "last_analyzed": "2026-12-10T20:25:33Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured, useful, and verifiable. Gate evaluations are clear, specific numbers are reported, and the ATH matches the state file. Follows skill specification correctly.",
+  "assessment": "Substantive, well-structured output with verifiable data (token address, prices, gate evaluations). Clear communication of results and status.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-22",
-      "score": 4,
-      "ts": "2026-11-22T02:34:55Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-22",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-10",
       "score": 4,
       "ts": "2026-12-10T04:59:54Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 4,
+      "ts": "2026-12-10T20:25:33Z",
       "harness": "claude"
     }
   ]

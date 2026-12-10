@@ -1,16 +1,24 @@
 ## Summary
 
-I executed the `price-alert` skill for WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum:
+Successfully executed the **price-alert** skill for WBTC on Ethereum.
 
-**Gates evaluated:**
-- **ATH**: Current price $48,976.018 is below the stored ATH of $67,957.69 — unchanged.
-- **Sharp-move**: H1 change of -0.13% is outside the ±20% threshold — quiet.
-- **Targets**: No targets configured — none evaluated.
+### What happened
 
-**Result:** `PRICE_ALERT_OK` — no gates fired, so no notifications were sent.
+**Token**: WBTC (Wrapped BTC) — `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599`
 
-**Files modified:**
-- Updated `memory/topics/price-alert-state.json` with current price and `last_run_at`.
-- Created `memory/logs/2026-12-10.md` with today's run log.
+**Current price**: $47,634.13
+- 1h change: +0.16%
+- 24h change: -4.65%
 
-The price is currently below the ATH from December 1st, with a modest 24-hour gain of 3.08%. No action needed this run.
+**Gates evaluated**:
+- **ATH gate**: Quiet (price $47,634.13 < stored ATH $67,957.69)
+- **Sharp-move gate**: Quiet (1h change 0.16% < 20% threshold)
+- **Target-crossing gate**: No targets configured
+
+**Status**: `PRICE_ALERT_OK` — No notifications sent (no events worth alerting on)
+
+### Files modified
+- `memory/logs/2026-12-10.md` — Appended run log
+- `memory/topics/price-alert-state.json` — Updated `last_run_at` and `ath.observed_at` timestamps to `2026-12-10T20:20:22Z`
+
+The skill completed cleanly with no alerts firing — WBTC is trading below its all-time high and showing only minor short-term volatility, which doesn't meet any of the configured gate thresholds.

@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-09T13:41:46Z",
+  "last_analyzed": "2026-12-10T04:59:54Z",
   "quality_score": 4,
-  "assessment": "Substantive clean-run alert check with verifiable price, pool, ATH and gate evaluations, plus a useful note on the off-peg quote discrepancy.",
+  "assessment": "Substantive, well-structured, useful, and verifiable. Gate evaluations are clear, specific numbers are reported, and the ATH matches the state file. Follows skill specification correctly.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-21",
-      "score": 4,
-      "ts": "2026-11-21T22:32:06Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-22",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-09",
       "score": 4,
       "ts": "2026-12-09T13:41:46Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 4,
+      "ts": "2026-12-10T04:59:54Z",
       "harness": "claude"
     }
   ]

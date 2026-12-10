@@ -335,4 +335,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-09,skill-repair,claude-sonnet-5,997938,15992,411128,0
 2026-12-09,github-monitor,claude-sonnet-5,220831,5388,511891,0
 2026-12-10,price-alert,claude-sonnet-5,298367,2257,209074,0
-2026-12-10,github-monitor,claude-sonnet-5,783509,8725,165780,0
+2026-12-10,token-movers,claude-sonnet-5,1337745,16512,260824,0

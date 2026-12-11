@@ -1,0 +1,8 @@
+{
+  "query": "query($owner: String!, $repo: String!, $prNumber: Int!) {\n  repository(owner: $owner, name: $repo) {\n    pullRequest(number: $prNumber) {\n      number\n      title\n      url\n      updatedAt\n      isDraft\n      reviewDecision\n      mergeable\n      commits(last: 1) {\n        nodes { commit {\n          statusCheckRollup {\n            state\n            contexts(first: 100) {\n              nodes { ... on CheckRun { name conclusion status } }\n            }\n          }\n        } }\n      }\n      labels(first: 10) { nodes { name color description } }\n      author { login }\n    }\n  }\n}",
+  "variables": {
+    "owner": "aeonfun",
+    "repo": "aeon",
+    "prNumber": 1438
+  }
+}

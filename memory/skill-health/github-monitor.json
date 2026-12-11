@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-10T20:18:30Z",
-  "quality_score": 3,
-  "assessment": "Concise clean scan with verifiable PR notes and zero actionable items; adequate but thin detail.",
+  "last_analyzed": "2026-12-11T10:23:56Z",
+  "quality_score": 4,
+  "assessment": "Solid output: verifiable, focused on core repo, directly actionable",
   "flags": [],
   "avg_score": 3.4,
   "history": [
-    {
-      "date": "2026-10-25",
-      "score": 4,
-      "ts": "2026-10-25T09:53:42Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-28",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-10",
       "score": 3,
       "ts": "2026-12-10T20:18:30Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 4,
+      "ts": "2026-12-11T10:23:56Z",
       "harness": "claude"
     }
   ]

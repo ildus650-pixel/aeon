@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-11T10:21:03Z",
-  "quality_score": 5,
-  "assessment": "Substantive, well-structured, and fully verifiable - completed the price-alert task with precise data, clear gate status, and appropriate logging",
+  "last_analyzed": "2026-12-12T03:51:15Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured output that provides verifiable price gate results without false signals",
   "flags": [],
-  "avg_score": 3.9,
+  "avg_score": 3.97,
   "history": [
-    {
-      "date": "2026-11-22",
-      "score": 2,
-      "ts": "2026-11-22T18:04:32Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-22",
       "score": 5,
@@ -184,6 +178,12 @@
       "date": "2026-12-11",
       "score": 5,
       "ts": "2026-12-11T10:21:03Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-12",
+      "score": 4,
+      "ts": "2026-12-12T03:51:15Z",
       "harness": "claude"
     }
   ]

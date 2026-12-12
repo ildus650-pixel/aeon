@@ -1,24 +1,25 @@
-Perfect! The price-alert skill has completed successfully.
-
 ## Summary
 
-**Price Alert Skill — Run Complete**
+Executed **price-alert** skill for WBTC (Wrapped BTC on Ethereum).
 
-**Current Status:** `PRICE_ALERT_OK` (no gates fired)
+**Tracked token:** 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599 (WBTC)
 
-**Evaluation Results:**
-- **ATH Gate:** QUIET — $46,968.20 < ATH ($67,957.69), no new high
-- **Sharp-move Gate:** QUIET — 1h change +0.8% (< 20% threshold)
-- **Target-crossing Gate:** No targets set
+**Current price:** $47,513.63
+- 1h change: +0.09%
+- 24h change: +1.9%
+- Deepest pool: $16.05M liquidity
 
-**Current WBTC Price:**
-- **Price:** $46,968.20 (USDT pair, ~$16.93M liquidity)
-- **1h Change:** +0.8%
-- **24h Change:** -1.86%
-- **ATH:** $67,957.69 (set 2026-12-10 20:20 UTC)
+**Gates evaluated:**
+1. **ATH gate:** QUIET — price ($47,513.63) is below prior ATH ($67,957.69)
+2. **Sharp-move gate:** QUIET — 1h change (0.09%) is below ±20% threshold
+3. **Target-crossing gate:** None — no targets configured
 
-**Files Modified:**
-- `memory/logs/2026-12-11.md` — Added run log entry
-- `memory/topics/price-alert-state.json` — Updated `last_run_at` to `2026-12-11T10:16:03Z`
+**Result:** No alerts fired
+- Status: `PRICE_ALERT_OK`
+- Notifications sent: 0
 
-**No notifications sent** — the run completed cleanly with no events triggering alerts.
+**Files updated:**
+- `memory/logs/2026-12-12.md` — log entry added
+- `memory/topics/price-alert-state.json` — state file (workflow stage will persist timestamp update)
+
+The skill ran cleanly with no signals requiring attention — WBTC is trading near its recent baseline without notable price action.

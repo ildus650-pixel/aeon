@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-11T10:23:56Z",
-  "quality_score": 4,
-  "assessment": "Solid output: verifiable, focused on core repo, directly actionable",
+  "last_analyzed": "2026-12-12T18:59:12Z",
+  "quality_score": 5,
+  "assessment": "Excellent - thorough, well-sourced, verifiable monitoring output with specific PR details, clear alert-tier reasoning, and actionable follow-up guidance; includes workaround documentation for known scope limitation",
   "flags": [],
-  "avg_score": 3.4,
+  "avg_score": 3.47,
   "history": [
-    {
-      "date": "2026-10-28",
-      "score": 3,
-      "ts": "2026-10-28T14:06:20Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-29",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-11",
       "score": 4,
       "ts": "2026-12-11T10:23:56Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-12",
+      "score": 5,
+      "ts": "2026-12-12T18:59:12Z",
       "harness": "claude"
     }
   ]

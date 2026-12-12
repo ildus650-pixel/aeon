@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-10T20:19:34Z",
+  "last_analyzed": "2026-12-12T19:11:20Z",
   "quality_score": 4,
-  "assessment": "Concise, well-sourced digest with specific dated developments and clear why-it-matters framing; minor unsourced glance items prevent an excellent score.",
+  "assessment": "Substantive, well-sourced daily digest of relevant cybersecurity and tech news with practical context",
   "flags": [],
-  "avg_score": 3.53,
+  "avg_score": 3.6,
   "history": [
-    {
-      "date": "2026-10-23",
-      "score": 2,
-      "ts": "2026-10-23T23:25:06Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-24",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-10",
       "score": 4,
       "ts": "2026-12-10T20:19:34Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-12",
+      "score": 4,
+      "ts": "2026-12-12T19:11:20Z",
       "harness": "claude"
     }
   ]

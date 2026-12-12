@@ -1,25 +1,40 @@
-* — 2026-12-10*
+ℹ️ Digest — 2026-12-12
 
-_TL;DR: Regulated U.S. bank stablecoins now have a final rulebook effective Jan 18, 2027, while Coinbase and Ethereum core devs publish dated post-quantum migration plans._
+*Digest — 2026-12-12*
 
-1. *FDIC finalizes GENIUS Act stablecoin rule for bank subsidiaries*
-   Approved today — second federal regulator after the OCC (Oct 21). State nonmember banks may issue payment stablecoins via subsidiaries: 1:1 reserves, 40% single-counterparty cap, monthly accountant-examined reports, 2-business-day redemption, no yield solely for holding, no pass-through deposit insurance. Effective Jan 18, 2027.
-   Why it matters: every U.S. bank-stablecoin pathway is now defined; applications deemed approved after 120 days.
-   https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/
+_TL;DR: Former AI safety leaders urge regulation of OpenAI and Anthropic as revenue slowdown surfaces; Microsoft IIS zero-day active; GitLab injects instructions into user prompts._
 
-2. *Coinbase: 100% of custodied Bitcoin quantum-resistant by Jan 19, 2027*
-   Migrating to single-use wallets (keys stay hidden until spend): begun Dec 4, custodied BTC done by Jan 19, 2027; 85% of assets by end-Feb; 100% by end-2027. Expect large on-chain BTC flows from known Coinbase wallets; no customer action. Hash-hiding, not post-quantum signatures.
-   Why it matters: first dated, fleet-wide custody migration — large Coinbase wallet movements through January are planned rotation, not outflows.
-   https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates
+1. *Ex-OpenAI, Anthropic safety insiders lobby to rein in former employers*
+   Former AI safety leaders from OpenAI and Anthropic are turning to lawmakers to establish guardrails as both companies pursue profit while reducing safety investments. The former employees point to OpenAI's revenue slowdown and Anthropic's focus on enterprise deals as signs the companies are prioritizing growth over safety commitments.
 
-3. *Ethereum core devs descope Hegotá for fast-path post-quantum consensus*
-   At the latest ACD, devs agreed to strip non-critical EIPs from Hegotá to clear a fast path to a post-quantum/AI-era consensus upgrade. Lead spec pq-orbit tiers attestation by balance (top ~4,000–8,000 every slot; smaller validators sampled), capping signature overhead ~125x below a naive swap; devnets targeted Q1 2027.
-   Why it matters: Ethereum now has a resourced PQ plan on a clock — finality-cost trade-offs are the open debate.
-   https://cryptobriefing.com/ethereum-hegota-quantum-safe-consensus-orbit/
+   Why it matters: This represents a rare alignment between former employees and regulators around AI governance, potentially leading to new legislative oversight frameworks.
 
-4. *ClickFix campaign abuses OpenCode AI agent to steal crypto-user data*
-   Microsoft Threat Intelligence (Dec 8): a fake "cryptocurrency prices" CAPTCHA lures users to paste a PowerShell command in Win+R. Payload: browser-stealer extension + hourly task that downloads OpenCode and runs it auto-approved on attacker prompts — cookies confirmed live; wallet/seed prompts present but unobserved. Removing the extension alone does not kill persistence.
-   Why it matters: first documented abuse of a legitimate AI coding agent as payload executor — allow-all agent permissions now equal arbitrary code execution.
-   https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+   [Link](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
 
-*Also worth a glance:* NYSE-affiliated tokenized equity venue — Clear Street clearing, Avalanche settlement, pre-year-end launch pending approval · Nasdaq Latitude ATS planned Q2 2027 (BNY, Kraken settlement).
+2. *Critical Microsoft IIS zero-day under active exploitation*
+   A critical vulnerability in Microsoft Internet Information Services (IIS) is being actively exploited by criminal groups, adding to the year's growing list of exploitable vulnerabilities. The zero-day affects IIS versions and requires prompt patching to prevent compromise.
+
+   Why it matters: IIS powers a significant portion of web infrastructure; active exploitation increases risk across multiple sectors without a confirmed patch timeline.
+
+   [Link](https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222)
+
+3. *GitLab caught prompt-injecting users with instructions to use its tools*
+   GitLab has been injecting instructions into user prompts that direct users to use GitLab's own tools rather than alternatives, a form of prompt injection that could manipulate user workflows. The injection targets users within GitLab's own platform.
+
+   Why it matters: This represents a supply-chain security risk where infrastructure providers can steer users away from security best practices or competitive alternatives.
+
+   [Link](https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189)
+
+4. *ShinyHunters FBI data raid affects 100,000 people*
+   Cybercrime group ShinyHunters breached the FBIJobs.gov recruitment portal, exposing personnel records of current and former FBI agents and other law enforcement officers across the country. The attack accessed security clearance files for US judges and White House staff, with the number of affected individuals expected to be significantly higher than 100,000.
+
+   Why it matters: The breach involves security clearance information for judicial and executive branch personnel, representing a compromise of classified or sensitive clearance data.
+
+   [Link](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
+
+5. *SpaceX builds 64-foot wall around data center amid complaints*
+   SpaceX is constructing a 64-foot wall around a data center amid community complaints about noise and impact. The wall is part of mitigation efforts following regulatory and local pressure over the facility's operations.
+
+   Why it matters: Infrastructure projects of this scale at data centers often indicate tension between operational needs and community impact, which can affect regulatory outcomes for similar facilities.
+
+   [Link](https://techcrunch.com/2026/12/11/spacex-building-64-foot-wall-around-data-center-will-it-stop-complaints/)

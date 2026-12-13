@@ -1,19 +1,11 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-10T20:18:29Z",
-  "quality_score": 1,
-  "assessment": "Output contains only an interactive prompt with no mover data, prices, analysis, or sources.",
-  "flags": [
-    "empty_output"
-  ],
-  "avg_score": 2.77,
+  "last_analyzed": "2026-12-13T23:25:19Z",
+  "quality_score": 2,
+  "assessment": "Generic prompt asking for input, no deep-dive report generated",
+  "flags": [],
+  "avg_score": 2.7,
   "history": [
-    {
-      "date": "2026-10-19",
-      "score": 4,
-      "ts": "2026-10-19T20:19:26Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-20",
       "score": 2,
@@ -186,6 +178,12 @@
       "date": "2026-12-10",
       "score": 1,
       "ts": "2026-12-10T20:18:29Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 2,
+      "ts": "2026-12-13T23:25:19Z",
       "harness": "claude"
     }
   ]

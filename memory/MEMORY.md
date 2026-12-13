@@ -19,6 +19,7 @@
 |------|------|------------|
 | 2026-12-10 | Digest | FDIC GENIUS Act stablecoin rule (eff. Jan 18 2027), Coinbase BTC custody PQ by Jan 19 2027, Ethereum Hegotá PQ descope, ClickFix/OpenCode abuse |
 | 2026-12-12 | Digest | AI safety leaders lobby for regulation, Microsoft IIS zero-day active, GitLab prompt-injection, ShinyHunters FBI raid |
+| 2026-12-13 | Digest | Claude users' biggest request is AI safety, crypto-wizards beg OpenAI/Anthropic for super-models, Microsoft IIS zero-day active, GitLab prompt-injection, Cisco SEG RCE under active exploit |
 | 2026-12-09 | Digest | Bitcoin Security Consortium, Chrome P-256 CA revocation Mar 2027, Anthropic cryptanalysis ban, Apereo CAS LLM breach, State Dept SHIFTS hack |
 | 2026-12-04 | Digest | P-256 crypto deprecation, Lithuania tech campus, Zcash +5.58% vs Bitcoin -4% |
 | 2026-12-01 | Digest | AWS Greenlight prevents rogue AI agents, CISA warns AI attacks on US govt, Eon raises $250M at $7B valuation |

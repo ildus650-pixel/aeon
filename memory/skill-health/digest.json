@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-12T19:11:20Z",
+  "last_analyzed": "2026-12-13T23:29:34Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-sourced daily digest of relevant cybersecurity and tech news with practical context",
+  "assessment": "Substantive, well-sourced daily digest with specific, verifiable claims and clear actionable links. Content aligns to strategy's prioritization of signal over filler.",
   "flags": [],
-  "avg_score": 3.6,
+  "avg_score": 3.63,
   "history": [
-    {
-      "date": "2026-10-24",
-      "score": 3,
-      "ts": "2026-10-24T14:15:18Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-25",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-12",
       "score": 4,
       "ts": "2026-12-12T19:11:20Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 4,
+      "ts": "2026-12-13T23:29:34Z",
       "harness": "claude"
     }
   ]

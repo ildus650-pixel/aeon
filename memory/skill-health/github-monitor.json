@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-12T18:59:12Z",
-  "quality_score": 5,
-  "assessment": "Excellent - thorough, well-sourced, verifiable monitoring output with specific PR details, clear alert-tier reasoning, and actionable follow-up guidance; includes workaround documentation for known scope limitation",
+  "last_analyzed": "2026-12-14T11:10:40Z",
+  "quality_score": 4,
+  "assessment": "Correctly executed monitor view: verified log, watched-repo, and documented GraphQL workaround match the output; PR/issue/release tiering and silent no-notification on empty tiers follow the skill spec.",
   "flags": [],
   "avg_score": 3.47,
   "history": [
-    {
-      "date": "2026-10-29",
-      "score": 4,
-      "ts": "2026-10-29T16:06:24Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-31",
       "score": 1,
@@ -184,6 +178,12 @@
       "date": "2026-12-12",
       "score": 5,
       "ts": "2026-12-12T18:59:12Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-14",
+      "score": 4,
+      "ts": "2026-12-14T11:10:40Z",
       "harness": "claude"
     }
   ]

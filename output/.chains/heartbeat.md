@@ -1,27 +1,22 @@
-ℹ️ Priority Brief — 2026-12-14
-
-*Priority Brief — 2026-12-14*
+*Priority Brief — 2026-12-15*
 
 *Focus today*
-1. Buy OpenRouter credits — why now: fleet at 33–46% success, root cause of ISS-8/ISS-11 and 5 open skill-repair PRs
-2. Merge or close stale PRs #27 + #26 — why now: quota trims open 60+ days, would cut OpenRouter pressure on price-alert/token-movers
-3. Restore ambient heartbeat cron — why now: status page dark 61 days (since 2026-10-14), still shows stale 🔴 DEGRADED
+
+1. Buy OpenRouter credits (fleet still on 50/day free tier; digest 42%, skill-repair 40% lifetime success) — why now: root cause of 33-46% fleet-wide failures persists despite previous briefs
+2. Merge PRs 26 and 27 (quota trims for price-alert and token-movers; dependabot #29–#33 aging 10+ days) — why now: stale PRs blocking quota optimization
+3. Fix github-monitor PR query (gh pr list --json fails on read:org scope; working GraphQL shape documented in gh-cli-scope-workaround.md) — why now: chronic error costing PR tier repeatedly
 
 *Since yesterday*
-- digest: RSS fallback shipped 4 items (xAI/WebSearch 529 errors, xAI key untested)
-- token-movers: broad risk-on — 71/100 coins green, median +0.9%
-- price-alert: WBTC $48.5K, ATH $68K unchanged, sharp-move gate quiet
-- heartbeat brief ran 2026-12-12 with identical 3 focus items — no movement
-- cron-state flags: digest 0.42, skill-repair 0.40, token-movers 0.54, heartbeat 0.62, github-monitor 0.69, price-alert 0.73
 
-*Watch*
-- Armstrong (Coinbase): crypto will be preferred AI currency — agents need native payment rails, underscores OpenRouter quota pain
-- AI agents mainstream but crypto at 0.6–7.5% of x402 volume (CoinDesk) — micropayments only, card rails still dominant
-- Anthropic bans crypto-breaking work; Bitcoin/Ethereum in post-quantum "war mode" (The Block, CoinDesk) — infra stress rising
+- quota trims: PRs 26 (token-movers) and 27 (price-alert) still open since Oct 10/13
+- digest success: 42% lifetime rate (last_failed 2026-12-08T16:02:09Z)
+- skill-repair success: 40% lifetime rate (never recovered)
+- xAI Responses API: returns http-400 (XAI_API_KEY present but unusable)
 
 *Running today*
-- price-alert @ 00:00, 02:00, 04:00… UTC (2-hourly)
-- token-movers @ 12:00 UTC
-- digest @ 14:00 UTC
-- github-monitor @ 09:00 UTC
-- heartbeat @ 08:00 UTC (this brief)
+
+- token-movers at 12:00 UTC
+- digest at 14:00 UTC
+- price-alert at hourly intervals
+- github-monitor at 09:00 UTC
+- skill-repair (reactive)

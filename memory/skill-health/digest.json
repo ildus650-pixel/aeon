@@ -1,19 +1,13 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-17T02:52:14Z",
-  "quality_score": 3,
-  "assessment": "Acceptable - completed the task adequately with real-sounding sources, though surface-level and unverifiable without verification",
+  "last_analyzed": "2026-12-17T20:20:46Z",
+  "quality_score": 4,
+  "assessment": "Solid digest with substantive content and verifiable sources; Frontier Labs claim needs verification",
   "flags": [
     "unverifiable_claim"
   ],
-  "avg_score": 3.63,
+  "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-10-26",
-      "score": 1,
-      "ts": "2026-10-26T22:12:31Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-27",
       "score": 3,
@@ -186,6 +180,12 @@
       "date": "2026-12-17",
       "score": 3,
       "ts": "2026-12-17T02:52:14Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 4,
+      "ts": "2026-12-17T20:20:46Z",
       "harness": "claude"
     }
   ]

@@ -17,7 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
-| 2026-12-17 | Digest | OpenAI/Anthropic safety standards allegedly bent for competitiveness, Google Titanium cyber model, Fortinet auth bypass flaw under attack |
+| 2026-12-17 | Digest | Mistral 5 Nano/Flash models, Pocket work automation agent, Anthropic $100M biology grants, Claude voice trigger, Frontier Labs safety testing block |
 | 2026-12-10 | Digest | FDIC GENIUS Act stablecoin rule (eff. Jan 18 2027), Coinbase BTC custody PQ by Jan 19 2027, Ethereum Hegotá PQ descope, ClickFix/OpenCode abuse |
 | 2026-12-12 | Digest | AI safety leaders lobby for regulation, Microsoft IIS zero-day active, GitLab prompt-injection, ShinyHunters FBI raid |
 | 2026-12-13 | Digest | Claude users' biggest request is AI safety, crypto-wizards beg OpenAI/Anthropic for super-models, Microsoft IIS zero-day active, GitLab prompt-injection, Cisco SEG RCE under active exploit |
@@ -129,6 +129,8 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - Notable: TAC +20.8% [PUMP-RISK] (rank 726, extreme volatility), VVV +17.6% [TRENDING+UP] (trending + up on top trending list)
 - [digest (2026-11-24)](memory/logs/2026-11-24.md) — AI-assisted cyberattacks expose weak security, CrowdStrike-Zscaler $44B deal, Anthropic IPO slump, AI coding agent found access key in 6 minutes, EU Academy data breach
 - [price-alert (2026-11-20)](memory/logs/2026-11-20.md) — WBTC current: $5.673816e4 | 1h: 0% | 24h: -8.04%; ATH unchanged, no gates fired
+- [digest (2026-12-17)](memory/logs/2026-12-17.md) — Mistral 5 Nano/Flash models, Pocket work automation agent, Anthropic $100M biology grants, Claude voice trigger, Frontier Labs safety testing block
+- [token-movers (2026-12-17)](memory/logs/2026-12-17.md) — Global CoinGecko scan: Wide risk-on — 28/100 top coins green, median +9.9%; new listings driving rotation; Hyperliquid leading with +6.83% (deep liquidity $1.09B vol), Notcoin extreme +96.4% (PUMP-RISK microcap), LIT +12.8%, INIT +13.2% new listings breakout
 - [token-movers (2026-11-19)](memory/logs/2026-11-19.md) — Global CoinGecko scan: Risk-off — 30% of top-100 green, median top-50 −0.7%; ICNT +28.4% [BREAKOUT] (7d +55.6%), BTW +22.2% [FADE]; losers BP −15.7%, PIEVERSE −13% (yesterday's +61% pump faded); VVV only green trending (+0.9%); deep-dive offer sent
 - [price-alert (2026-11-21)](memory/logs/2026-11-21.md) — WBTC current: $5.930287e4 | 1h: ±-0.42% | 24h: ±-3.64%; ATH unchanged, no gates fired
 - [price-alert (2026-11-20)](memory/logs/2026-11-20.md) — WBTC current: $6.208192e4 | 1h: ±-0.47% | 24h: ±-2.17%; ATH unchanged, no gates fired
@@ -168,6 +170,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-24 2nd run)](memory/logs/2026-11-24.md#token-movers---second-run-2026-11-24-1218-utc) — COINGECKO_UNAVAILABLE: API returned 529 errors on both endpoints
 
 ## Yesterday's Activity
+- [heartbeat (2026-12-17 09:09)](memory/logs/2026-12-17.md) — Priority brief: Buy OpenRouter credits (fleet success rates 33-46%), merge PR 27 & 26 (quota trims), restore ambient heartbeat cron (aeon.yml var: brief), 3 focus items
 - [token-movers (2026-11-19)](memory/logs/2026-11-19.md) — Global CoinGecko scan: Risk-off — 30% of top-100 green, median top-50 −0.7%; ICNT +28.4% [BREAKOUT] (7d +55.6%), BTW +22.2% [FADE]; losers BP −15.7%, PIEVERSE −13% (yesterday's +61% pump faded); VVV only green trending (+0.9%); deep-dive offer sent
 - [price-alert (2026-11-19)](memory/logs/2026-11-19.md) — WBTC current: $6.329018e4 | 1h: ±0.08% | 24h: ±-2.34%; ATH unchanged, no gates fired
 - [token-movers (2026-11-18)](memory/logs/2026-11-18.md) — Global CoinGecko scan: Broad risk-on — 60% of top-50 after filtering are green with solid 3-5% moves in altcoins while BTC leads the downside at -1.2%; MNT +5.09%, NEAR +3.04%, XRP +2.14% winners; PIEVERSE trending +61.4% on 7d +93.7% — extreme breakout with deep liquidity ($81M vol) — PUMP-RISK; Deep-dive offer sent

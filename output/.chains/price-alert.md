@@ -1,43 +1,27 @@
-I see the issue - I'm in read-only mode and can't write files. However, I can complete the skill logic and report the findings. Let me evaluate the gates using the data I already retrieved:
-
-**Current Price Analysis:**
-- Contract: 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599 (WBTC on Ethereum)
-- Deepest liquidity pair: ~$27.99M (ETH-USDC pair on Uniswap v4)
-- Current Price: $44,804.02
-- 1h Change: -0.45%
-- 24h Change: -0.31%
-- Pool URL: https://dexscreener.com/ethereum/0x599326d9cd5e1ea0893305c87d5ec3199e7f05e94d72159f35dea381479a615e
-
-**Gate Evaluations:**
-
-1. **ATH Gate:**
-   - Prior ATH: $67,957.69 (set 2026-12-10)
-   - Current: $44,804.02
-   - Verdict: No new ATH (current < prior ATH)
-   - Last ATH alert: 2026-12-01 (more than 4h ago, but price is below ATH)
-
-2. **Sharp-Move Gate:**
-   - H1 Change: -0.45%
-   - Threshold: ±20%
-   - abs(-0.45) >= 20? No
-   - Last sharp_move alert: 2026-11-14
-   - Verdict: No sharp move
-
-3. **Target Crossing Gate:**
-   - No targets configured
-   - Verdict: None evaluated
+The price-alert skill execution is complete. No notification was sent (clean `PRICE_ALERT_OK` run — per `CLAUDE.md` notifications rules, no-change runs send nothing).
 
 ## Summary
 
-**Skill: price-alert**
+Executed **skills/price-alert/SKILL.md** for today (2026-12-17):
 
-- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599)
-- **Current**: $44,804.02 | 1h: -0.45% | 24h: -0.31%
-- **ATH**: $67,957.69 (set 2026-12-10) [UNCHANGED]
-- **Sharp-move gate**: QUIET
-- **Targets evaluated**: none → none
-- **Verdicts fired**: NONE
-- **Notifications sent**: 0
-- **Status**: PRICE_ALERT_OK
+**Step 1 — Parse var:** `${var}` was empty → `MODE=execute`, `TARGETS=()`.
 
-The price is currently below the ATH of $67,957.69, and the 1-hour move of -0.45% does not meet the ±20% sharp-move threshold. No alerts were fired.
+**Step 2 — Resolve tracked token:** `memory/MEMORY.md` Tracked Token table → **WBTC**, contract `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599` (matches `^0x[0-9a-fA-F]{40}$`), chain `ethereum`. State file contract matches → no state reset.
+
+**Step 3 — Fetch price:** DexScreener `/latest/dex/tokens/{CONTRACT}` responded successfully. All pairs are `chainId: ethereum`; deepest-liquidity pair = Curve WBTC/crvUSD pool ($35.8M liquidity) at **$46,137.67** (`h1: +0.61%`, `h24: +4.43%`).
+
+**Step 4 — ATH gate:** current $46,137.67 < stored ATH $67,957.69 → no new high.
+
+**Step 5 — Sharp-move gate:** |+0.61%| < 20% → QUIET.
+
+**Step 6 — Target gate:** no targets configured → nothing evaluated.
+
+**Step 7 — Combine:** no gates fired → verdict `OK`, no notification.
+
+**Step 8 — Persist:** updated `memory/topics/price-alert-state.json` (`last_run_at: 2026-12-17T09:08:03Z`); validated with `jq empty`.
+
+**Step 9 — Log:** appended `## Price Threshold Alert` block to `memory/logs/2026-12-17.md` with status `PRICE_ALERT_OK`.
+
+**Verdicts fired:** NONE | **Notifications sent:** 0
+
+Follow-up actions: none — no gates fired and no token/target changes needed.

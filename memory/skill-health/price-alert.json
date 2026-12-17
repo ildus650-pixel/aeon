@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-17T02:55:46Z",
-  "quality_score": 5,
-  "assessment": "Substantive, well-structured, verifiable, and aligned with strategy priorities",
+  "last_analyzed": "2026-12-17T09:09:51Z",
+  "quality_score": 4,
+  "assessment": "Clean, well-structured no-op monitoring run with verifiable specifics (contract, liquidity, price, gate results) and correct no-notification behavior per policy.",
   "flags": [],
-  "avg_score": 3.93,
+  "avg_score": 4,
   "history": [
-    {
-      "date": "2026-11-25",
-      "score": 2,
-      "ts": "2026-11-25T04:28:37Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-25",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-17",
       "score": 5,
       "ts": "2026-12-17T02:55:46Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 4,
+      "ts": "2026-12-17T09:09:51Z",
       "harness": "claude"
     }
   ]

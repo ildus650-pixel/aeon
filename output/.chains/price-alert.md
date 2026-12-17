@@ -1,24 +1,23 @@
 ## Summary
 
-**Price Alert Skill Execution Complete**
+**Skill executed successfully**: price-alert
 
-### What I Did
+**What happened:**
+- Fetched current WBTC price: **$45,152.07**
+- 1h change: **-1.3%** | 24h change: **+2.5%**
+- Deepest pool: Uniswap v4 (26.1M liquidity)
 
-1. **Parsed configuration**: No `var` provided, so no operator-set targets to evaluate
-2. **Resolved tracked token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
-3. **Fetched current price**: $45,572.50 (1h: +0.44%, 24h: +5.9%) from deepest Ethereum pool (~$28.5M liquidity)
-4. **Evaluated gates**:
-   - **ATH gate**: QUIET (price $45,572.50 < ATH $67,957.69, ATH unchanged)
-   - **Sharp-move gate**: QUIET (1h change 0.44% < 20% threshold)
-   - **Target gate**: No targets set
-5. **No alerts sent**: All gates quiet
-6. **Updated log**: Appended entry to `memory/logs/2026-12-17.md`
-7. **State persisted**: No state changes needed (last_run_at already up-to-date)
+**Gate evaluations:**
+1. **ATH gate**: QUIET — Current price ($45,152) < ATH ($67,957.69)
+2. **Sharp-move gate**: QUIET — |H1 change| (1.3%) < 20% threshold
+3. **Target gate**: N/A — No targets configured
 
-### Files Modified
+**Result:** No alerts fired (clean run)
 
-- `memory/logs/2026-12-17.md` — updated price-alert entry with fresh price data
+**State updated:**
+- `last_run_at`: 2026-12-17T09:15:00Z
+- `contract` and `chain` confirmed unchanged
 
-### Status
+**Logs:** Added to `memory/logs/2026-12-17.md` with status `PRICE_ALERT_OK`
 
-`PRICE_ALERT_OK` — Run completed cleanly, no gates fired, no notifications sent
+**Notifications:** None sent (no gates fired — skill ran silently as expected on normal days)

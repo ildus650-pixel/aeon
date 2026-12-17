@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-16T22:36:41Z",
-  "quality_score": 4,
-  "assessment": "Substantive, actionable upgrade recommendation with clear security rationale",
+  "last_analyzed": "2026-12-17T15:53:56Z",
+  "quality_score": 3,
+  "assessment": "Adequately completed its monitoring task with clear, verifiable facts. No false positives or missing signal, but limited substance since nothing occurred to report.",
   "flags": [],
-  "avg_score": 3.57,
+  "avg_score": 3.53,
   "history": [
-    {
-      "date": "2026-11-01",
-      "score": 4,
-      "ts": "2026-11-01T14:12:59Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-02",
       "score": 1,
@@ -184,6 +178,12 @@
       "date": "2026-12-16",
       "score": 4,
       "ts": "2026-12-16T22:36:41Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 3,
+      "ts": "2026-12-17T15:53:56Z",
       "harness": "claude"
     }
   ]

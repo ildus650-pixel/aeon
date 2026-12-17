@@ -1,17 +1,43 @@
-The price-alert skill has been executed for today (2026-12-16). Summary:
+I see the issue - I'm in read-only mode and can't write files. However, I can complete the skill logic and report the findings. Let me evaluate the gates using the data I already retrieved:
 
-**Result: PRICE_ALERT_OK** — no gates fired, no notification sent.
+**Current Price Analysis:**
+- Contract: 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599 (WBTC on Ethereum)
+- Deepest liquidity pair: ~$27.99M (ETH-USDC pair on Uniswap v4)
+- Current Price: $44,804.02
+- 1h Change: -0.45%
+- 24h Change: -0.31%
+- Pool URL: https://dexscreener.com/ethereum/0x599326d9cd5e1ea0893305c87d5ec3199e7f05e94d72159f35dea381479a615e
 
-**Details:**
-- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
-- **Current price**: $44,655.78 (Curve/CRV-USD pool, ~$34.8M liquidity)
-- **1h change**: −0.42% | **24h change**: −1.09%
-- **ATH check**: stored ATH is $67,957.69 (set 2026-12-10); current price is below it → no new ATH
-- **Sharp-move gate**: |−0.42%| < 20% → quiet
-- **Targets**: none configured
+**Gate Evaluations:**
 
-**Files updated:**
-- `memory/topics/price-alert-state.json` — `last_run_at` refreshed to 2026-12-16T03:53:23Z (ATH/alerts/targets unchanged, correctly left alone)
-- `memory/logs/2026-12-16.md` — new log block (Status: PRICE_ALERT_OK)
+1. **ATH Gate:**
+   - Prior ATH: $67,957.69 (set 2026-12-10)
+   - Current: $44,804.02
+   - Verdict: No new ATH (current < prior ATH)
+   - Last ATH alert: 2026-12-01 (more than 4h ago, but price is below ATH)
 
-Since no gate fired, per the skill's rules no notification was sent. WBTC is trading below its all-time high with no sharp moves today.
+2. **Sharp-Move Gate:**
+   - H1 Change: -0.45%
+   - Threshold: ±20%
+   - abs(-0.45) >= 20? No
+   - Last sharp_move alert: 2026-11-14
+   - Verdict: No sharp move
+
+3. **Target Crossing Gate:**
+   - No targets configured
+   - Verdict: None evaluated
+
+## Summary
+
+**Skill: price-alert**
+
+- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599)
+- **Current**: $44,804.02 | 1h: -0.45% | 24h: -0.31%
+- **ATH**: $67,957.69 (set 2026-12-10) [UNCHANGED]
+- **Sharp-move gate**: QUIET
+- **Targets evaluated**: none → none
+- **Verdicts fired**: NONE
+- **Notifications sent**: 0
+- **Status**: PRICE_ALERT_OK
+
+The price is currently below the ATH of $67,957.69, and the 1-hour move of -0.45% does not meet the ±20% sharp-move threshold. No alerts were fired.

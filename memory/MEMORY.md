@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-17 | Digest | OpenAI/Anthropic safety standards allegedly bent for competitiveness, Google Titanium cyber model, Fortinet auth bypass flaw under attack |
 | 2026-12-10 | Digest | FDIC GENIUS Act stablecoin rule (eff. Jan 18 2027), Coinbase BTC custody PQ by Jan 19 2027, Ethereum Hegotá PQ descope, ClickFix/OpenCode abuse |
 | 2026-12-12 | Digest | AI safety leaders lobby for regulation, Microsoft IIS zero-day active, GitLab prompt-injection, ShinyHunters FBI raid |
 | 2026-12-13 | Digest | Claude users' biggest request is AI safety, crypto-wizards beg OpenAI/Anthropic for super-models, Microsoft IIS zero-day active, GitLab prompt-injection, Cisco SEG RCE under active exploit |

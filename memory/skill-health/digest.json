@@ -1,17 +1,13 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-13T23:29:34Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-sourced daily digest with specific, verifiable claims and clear actionable links. Content aligns to strategy's prioritization of signal over filler.",
-  "flags": [],
+  "last_analyzed": "2026-12-17T02:52:14Z",
+  "quality_score": 3,
+  "assessment": "Acceptable - completed the task adequately with real-sounding sources, though surface-level and unverifiable without verification",
+  "flags": [
+    "unverifiable_claim"
+  ],
   "avg_score": 3.63,
   "history": [
-    {
-      "date": "2026-10-25",
-      "score": 3,
-      "ts": "2026-10-25T17:34:39Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-26",
       "score": 1,
@@ -184,6 +180,12 @@
       "date": "2026-12-13",
       "score": 4,
       "ts": "2026-12-13T23:29:34Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 3,
+      "ts": "2026-12-17T02:52:14Z",
       "harness": "claude"
     }
   ]

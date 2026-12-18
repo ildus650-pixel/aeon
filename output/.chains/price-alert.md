@@ -1,20 +1,24 @@
 ## Summary
 
-Executed `price-alert` skill for WBTC:
+**price-alert skill executed successfully**
 
-**Evaluated gates:**
-- **ATH**: No new ATH (current $45,809.09 < ATH $67,957.69)
-- **Sharp-move**: No sharp move (-0.16% < 20% threshold)
-- **Targets**: None configured
+**Evaluation Results:**
+- Current price: $45,851.26 (WBTC on Ethereum)
+- H1 change: +0.34%
+- H24 change: +2.05%
+- ATH: $67,957.69 (unchanged)
 
-**State updated:**
-- `last_run_at` updated to 2026-12-18T15:44:39Z
-- State validated with `jq`
+**Gates Evaluated:**
+1. **ATH Gate**: QUIET — current price ($45,851.26) below prior ATH ($67,957.69)
+2. **Sharp Move Gate**: QUIET — |1h| = 0.34% < 20% threshold
+3. **Target Gate**: Not applicable — no targets configured
 
-**Log entry written:** `memory/logs/2026-12-18.md`
+**Notifications sent**: 0 (no gates fired)
 
-**Notifications sent:** 0 (no gates fired)
+**Files Modified:**
+- `memory/topics/price-alert-state.json` — updated `last_run_at` timestamp to `2026-12-18T23:39:23Z`
 
----
+**Status**: PRICE_ALERT_OK
 
-**Status:** `PRICE_ALERT_OK` — Run completed cleanly with no price alerts triggered.
+**Follow-up:**
+- No action required. The skill runs silently on normal days. Alerts will fire when price crosses ATH threshold, moves ±20% in 1h, or hits an operator-set target.

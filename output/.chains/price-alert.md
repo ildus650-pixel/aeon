@@ -1,27 +1,26 @@
 ## Summary
 
-The **price-alert** skill executed successfully for WBTC (wrapped Bitcoin) on Ethereum.
+I've executed the **price-alert** skill successfully. Here's what happened:
 
-### What happened
-- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599)
-- **Current price**: $44,741.48
-- **1h change**: -0.28%
-- **24h change**: -0.70%
+### Token & Price Data
+- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
+- **Current Price**: $44,921.93
+- **24h Change**: -1.25%
+- **1h Change**: +0.81%
+- **Pool**: https://dexscreener.com/ethereum/0x4585fe77225b41b697c938b018e2ac67ac5a20c0
 
-### Gate evaluation
-| Gate | Verdict | Reason |
-|------|---------|--------|
-| ATH (new high) | ❌ No | Current price $44,741.48 < ATH $67,957.69 |
-| Sharp move (±20% in 1h) | ❌ No | 1h change is -0.28%, below 20% threshold |
-| Target crossing | ❌ None | No targets configured |
+### Gate Evaluation
+1. **ATH Gate**: No new ATH (current $44,921.93 < ATH $67,957.69)
+2. **Sharp-Move Gate**: No sharp move detected (|1h| = 0.81% < 20% threshold)
+3. **Target Gate**: No targets configured
 
-### State updated
-- `memory/topics/price-alert-state.json` updated with new `last_run_at`
-- Log entry appended to `memory/logs/2026-12-18.md`
+### Results
+- **Status**: PRICE_ALERT_OK
+- **Notifications sent**: 0
+- **No alerts fired**: Normal market conditions
 
-### Notifications
-**None sent** — the run completed cleanly with no gates firing. ATH and sharp-move alerts require the price to move significantly, and target alerts require operator-configured levels.
+### Files Modified
+- `memory/topics/price-alert-state.json` — updated `last_run_at` to 2026-12-18T15:44:39+00:00Z
+- `memory/logs/2026-12-18.md` — appended third run log entry
 
-### Files modified
-- `memory/topics/price-alert-state.json` — updated with fresh run timestamp
-- `memory/logs/2026-12-18.md` — appended run details
+The skill ran cleanly with no significant price movements triggering any alerts.

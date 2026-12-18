@@ -352,3 +352,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-17,price-alert,claude-sonnet-5,54876,3322,626966,0
 2026-12-18,price-alert,claude-sonnet-5,113704,4979,759290,0
 2026-12-18,price-alert,claude-sonnet-5,31299,4140,547131,0
+2026-12-18,price-alert,claude-sonnet-5,98361,6254,946396,0

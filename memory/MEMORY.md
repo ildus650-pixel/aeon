@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-18 | Digest | OpenAI live video chat, EFF AI-removing extension, AdvancedMD healthcare outage, Anthropic model delays |
 | 2026-12-17 | Digest | Mistral 5 Nano/Flash models, Pocket work automation agent, Anthropic $100M biology grants, Claude voice trigger, Frontier Labs safety testing block |
 | 2026-12-10 | Digest | FDIC GENIUS Act stablecoin rule (eff. Jan 18 2027), Coinbase BTC custody PQ by Jan 19 2027, Ethereum Hegotá PQ descope, ClickFix/OpenCode abuse |
 | 2026-12-12 | Digest | AI safety leaders lobby for regulation, Microsoft IIS zero-day active, GitLab prompt-injection, ShinyHunters FBI raid |

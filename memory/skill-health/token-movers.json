@@ -1,19 +1,13 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-17T20:12:59Z",
-  "quality_score": 1,
-  "assessment": "Incomplete and non-functional - skill produced no usable output, only prompted for further input",
+  "last_analyzed": "2026-12-18T15:49:32Z",
+  "quality_score": 4,
+  "assessment": "Successfully completed its core task (tracking token movers) and handled the CoinGecko API limitation gracefully with clear communication and appropriate error handling. High-quality, truthful output.",
   "flags": [
-    "empty_output"
+    "api_error"
   ],
   "avg_score": 2.63,
   "history": [
-    {
-      "date": "2026-10-27",
-      "score": 4,
-      "ts": "2026-10-27T01:10:00Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-28",
       "score": 2,
@@ -186,6 +180,12 @@
       "date": "2026-12-17",
       "score": 1,
       "ts": "2026-12-17T20:12:59Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-18",
+      "score": 4,
+      "ts": "2026-12-18T15:49:32Z",
       "harness": "claude"
     }
   ]

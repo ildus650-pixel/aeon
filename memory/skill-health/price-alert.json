@@ -1,19 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-17T23:36:46Z",
-  "quality_score": 2,
-  "assessment": "Executed but output contains unverifiable specifics with no source attribution",
-  "flags": [
-    "unverifiable_claim"
-  ],
-  "avg_score": 3.97,
+  "last_analyzed": "2026-12-18T02:51:12Z",
+  "quality_score": 4,
+  "assessment": "Solid monitoring output with verifiable price data and clear gate evaluation",
+  "flags": [],
+  "avg_score": 4,
   "history": [
-    {
-      "date": "2026-11-26",
-      "score": 3,
-      "ts": "2026-11-26T15:34:52Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-27",
       "score": 4,
@@ -186,6 +178,12 @@
       "date": "2026-12-17",
       "score": 2,
       "ts": "2026-12-17T23:36:46Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-18",
+      "score": 4,
+      "ts": "2026-12-18T02:51:12Z",
       "harness": "claude"
     }
   ]

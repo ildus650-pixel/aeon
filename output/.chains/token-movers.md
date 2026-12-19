@@ -1,0 +1,1 @@
+token-movers: CoinGecko unreachable — markets endpoint overloaded (529 errors), trending also returning 529 errors. Skipping report.

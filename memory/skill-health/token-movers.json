@@ -1,19 +1,11 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-18T15:49:32Z",
-  "quality_score": 4,
-  "assessment": "Successfully completed its core task (tracking token movers) and handled the CoinGecko API limitation gracefully with clear communication and appropriate error handling. High-quality, truthful output.",
-  "flags": [
-    "api_error"
-  ],
-  "avg_score": 2.63,
+  "last_analyzed": "2026-12-19T14:57:44Z",
+  "quality_score": 3,
+  "assessment": "Acceptable - correctly reported a genuine CoinGecko overload error (529 codes) and why the report was skipped",
+  "flags": [],
+  "avg_score": 2.67,
   "history": [
-    {
-      "date": "2026-10-28",
-      "score": 2,
-      "ts": "2026-10-28T19:36:20Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-29",
       "score": 1,
@@ -186,6 +178,12 @@
       "date": "2026-12-18",
       "score": 4,
       "ts": "2026-12-18T15:49:32Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-19",
+      "score": 3,
+      "ts": "2026-12-19T14:57:44Z",
       "harness": "claude"
     }
   ]

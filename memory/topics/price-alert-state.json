@@ -2,9 +2,9 @@
   "contract": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
   "chain": "ethereum",
   "ath": {
-    "price_usd": 46886.76,
-    "observed_at": "2026-12-19T09:00:00Z",
-    "announced_at": null
+    "price_usd": 47379.92,
+    "observed_at": "2026-12-19T21:53:37.702751+00:00",
+    "announced_at": "2026-12-19T21:53:37.702767+00:00"
   },
   "last_alerts": {
     "ath": null,
@@ -12,5 +12,5 @@
     "target_hit": null
   },
   "targets": {},
-  "last_run_at": "2026-12-19T09:00:00Z"
+  "last_run_at": "2026-12-19T21:53:37.702769+00:00"
 }

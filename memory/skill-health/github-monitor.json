@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-19T18:54:36Z",
-  "quality_score": 2,
-  "assessment": "Minimal boilerplate - just a status line with no repo names, criteria, or context",
+  "last_analyzed": "2026-12-20T11:13:39Z",
+  "quality_score": 4,
+  "assessment": "Clear identification and fix for token permission issue with actionable steps",
   "flags": [],
-  "avg_score": 3.57,
+  "avg_score": 3.67,
   "history": [
-    {
-      "date": "2026-11-04",
-      "score": 1,
-      "ts": "2026-11-04T16:51:38Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-06",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-19",
       "score": 2,
       "ts": "2026-12-19T18:54:36Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 4,
+      "ts": "2026-12-20T11:13:39Z",
       "harness": "claude"
     }
   ]

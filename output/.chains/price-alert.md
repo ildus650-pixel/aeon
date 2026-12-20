@@ -1,23 +1,18 @@
 ## Summary
 
-**Price-alert skill completed.**
+Executed the **price-alert** skill for WBTC:
 
-**Current state:**
-- Token: BTC (WBTC) on Ethereum
-- Current price: $46,353.43
-- 1h change: -0.19%
-- 24h change: -1.51%
-- ATH: $47,379.92 (unchanged)
+**What happened:**
+- Fetched current price: $46,446.45 (Uniswap pool, $26.56M liquidity)
+- 1h change: -0.02%, 24h change: -1.59%
+- ATH gate: **UNCHANGED** (price $46,446.45 < ATH $47,379.92)
+- Sharp-move gate: **QUIET** (threshold ±20% not met)
+- Target-crossing gate: **QUIET** (no targets set)
 
-**Gates evaluated:**
-1. **ATH gate:** QUIET — price ($46,353.43) is below previous ATH ($47,379.92)
-2. **Sharp-move gate:** QUIET — 1h move (-0.19%) is below the ±20% threshold
-3. **Target-crossing gate:** N/A — no targets configured
-
-**Output:**
-- Log entry appended to `memory/logs/2026-12-20.md`
-- No notifications sent (all gates quiet)
+**No alerts fired** — the run completed cleanly with no price events meeting the alert criteria.
 
 **Files modified:**
-- `memory/logs/2026-12-20.md` — added price-alert entry
 - `memory/topics/price-alert-state.json` — updated `last_run_at` timestamp
+- `memory/logs/2026-12-20.md` — appended run log entry
+
+**Status:** `PRICE_ALERT_OK`

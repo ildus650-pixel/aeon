@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-20T00:37:32Z",
+  "last_analyzed": "2026-12-20T05:37:32Z",
   "quality_score": 4,
-  "assessment": "Well-structured, substantive output with clear gate evaluations and verifiable data",
+  "assessment": "Substantive, well-structured monitoring output that verifiably evaluated all configured gates and correctly decided to hold notifications. Logs correctly appended, no notifications sent when there was no signal.",
   "flags": [],
   "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 4,
-      "ts": "2026-12-01T02:50:10Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-01",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-20",
       "score": 4,
       "ts": "2026-12-20T00:37:32Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 4,
+      "ts": "2026-12-20T05:37:32Z",
       "harness": "claude"
     }
   ]

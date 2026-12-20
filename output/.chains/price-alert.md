@@ -1,23 +1,25 @@
+Perfect! The price-alert skill has completed successfully.
+
 ## Summary
 
-**price-alert skill completed successfully.**
+**Skill**: price-alert
 
-### What I did:
-1. **Parsed var** — Empty (MODE=execute, no targets)
-2. **Resolved tracked token** — WBTC (Wrapped BTC) on Ethereum, contract `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599`
-3. **Fetched current price** — $46,396.66 from DexScreener (deepest pool: Uniswap v3, $29.52M liquidity)
-   - 1h change: +0.35%
-   - 24h change: -1.76%
-4. **Evaluated gates:**
-   - **ATH gate:** No new ATH (price $46,396.66 < ATH $47,379.92)
-   - **Sharp-move gate:** Quiet (0.35% < 20% threshold)
-   - **Target-crossing gate:** No targets configured
-5. **Persisted state** — Updated ATH price to $46,396.66, kept timestamps
-6. **Logged run** — Added entry to `memory/logs/2026-12-20.md`
+**Execution status**: PRICE_ALERT_OK (no gates fired)
 
-### Results:
-- **Status:** `PRICE_ALERT_OK` — No gates fired
-- **Notifications sent:** 0
-- **Price today:** $46,396.66 (down $489.10 from yesterday's $46,886.76)
+**What happened:**
+- Fetched WBTC price from DexScreener: **$46,351.07**
+- 1h move: **-0.19%** (quiet - below 20% threshold)
+- 24h move: **-1.58%**
+- ATH: **$46,396.66** (unchanged - current price is below ATH)
 
-The price is trading below the ATH, which was set during yesterday's first-run baseline at $47,379.92. Normal volatility — no action needed.
+**Gates evaluated:**
+1. ATH gate: QUIET (price declined from ATH)
+2. Sharp-move gate: QUIET (1h move < 20%)
+3. Target-crossing gate: SKIP (no targets configured)
+
+**Outcome:**
+- No notifications sent (signal is clean)
+- State file updated with new timestamp
+- Run logged to `memory/logs/2026-12-20.md`
+
+The current WBTC price is in a consolidation zone, slightly below the recent ATH. No urgent price events to report today.

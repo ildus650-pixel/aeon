@@ -1,125 +1,288 @@
 #!/usr/bin/env python3
+"""Process CoinGecko markets + trending into token-movers report per SKILL.md."""
+
+import glob
 import json
 import re
 
-# Load markets data from the file that WebFetch saved
-with open('/home/runner/.claude/projects/-home-runner-work-aeon-aeon/fb7b941e-20e2-4fa5-8c9d-0bcedb077041/tool-results/call_7b48e3c193eb46ed87e135fd.txt', 'r') as f:
-    content = f.read()
+MARKETS = "/home/runner/work/aeon/aeon/tmp/markets.json"
+TRENDING = "/home/runner/work/aeon/aeon/tmp/trending.json"
+LOG_DIR = "/home/runner/work/aeon/aeon/memory/logs"
+TODAY = "2026-12-20"
+OUT_MD = "/home/runner/work/aeon/aeon/tmp/token-movers-report.md"
 
-# Strip markdown code block if present
-content = re.sub(r'^```json\s*', '', content)
-content = re.sub(r'\s*```$', '', content)
-markets = json.loads(content)
-
-trending_data = {
-    "coins": [
-        {"name": "Super Intelligent Identity", "symbol": "SIMD", "market_cap_rank": 800, "current_price": 0.02280187987576131, "price_change_percentage_24h_in_currency": 20.446275657989066},
-        {"name": "Derive", "symbol": "DRV", "market_cap_rank": 124, "current_price": 0.4411759097854263, "price_change_percentage_24h_in_currency": 19.424054291597205},
-        {"name": "Quantus", "symbol": "QTC", "market_cap_rank": 502, "current_price": 169.3761579033074, "price_change_percentage_24h_in_currency": 49.442580639813904},
-        {"name": "NEAR Protocol", "symbol": "NEAR", "market_cap_rank": 21, "current_price": 4.527094372626781, "price_change_percentage_24h_in_currency": -14.970389737511681},
-        {"name": "Pudgy Penguins", "symbol": "PENGU", "market_cap_rank": 114, "current_price": 0.00799028411996631, "price_change_percentage_24h_in_currency": -7.198495182561563},
-        {"name": "Pons", "symbol": "PONS", "market_cap_rank": 165, "current_price": 0.3493480144446806, "price_change_percentage_24h_in_currency": -7.91119859146486},
-        {"name": "Zcash", "symbol": "ZEC", "market_cap_rank": 10, "current_price": 1183.082839732995, "price_change_percentage_24h_in_currency": -10.450210035133695},
-        {"name": "Bitcoin", "symbol": "BTC", "market_cap_rank": 1, "current_price": 81761.11917160737, "price_change_percentage_24h_in_currency": -1.7969764344888168},
-        {"name": "Quant", "symbol": "QNT", "market_cap_rank": 34, "current_price": 236.22118994246003, "price_change_percentage_24h_in_currency": -6.093452308281785},
-        {"name": "Sui", "symbol": "SUI", "market_cap_rank": 29, "current_price": 1.0506498101515698, "price_change_percentage_24h_in_currency": -6.214812070593754},
-        {"name": "Pearl", "symbol": "PRL", "market_cap_rank": 121, "current_price": 1.3513474700151844, "price_change_percentage_24h_in_currency": -3.0244330084297144},
-        {"name": "Monad", "symbol": "MON", "market_cap_rank": 153, "current_price": 0.02396069654530129, "price_change_percentage_24h_in_currency": -7.091328994731254},
-        {"name": "Jupiter", "symbol": "JUP", "market_cap_rank": 72, "current_price": 0.3373372491261698, "price_change_percentage_24h_in_currency": -4.3482214008659446},
-        {"name": "Pyth Network", "symbol": "PYTH", "market_cap_rank": 97, "current_price": 0.08341986615586912, "price_change_percentage_24h_in_currency": 14.612220642924203},
-        {"name": "peaq", "symbol": "PEAQ", "market_cap_rank": 285, "current_price": 0.03900426492598408, "price_change_percentage_24h_in_currency": -2.5061136352412148}
-    ]
+STABLECOIN_IDS = {
+    "tether", "usd-coin", "dai", "first-digital-usd", "usde", "tusd", "usdd",
+    "pyusd", "fdusd", "paxg",
 }
+STABLE_PREFIXES = ("usd", "eur", "gbp")
 
-# Filter stablecoins
-stablecoins = {'tether', 'usd-coin', 'dai', 'first-digital-usd', 'usde', 'tusd', 'usdd', 'pyusd', 'fdusd', 'paxg', 'usdc'}
 
-# Filter and sort by 24h change
+def load_json(path):
+    with open(path) as f:
+        return json.load(f)
+
+
+coins = load_json(MARKETS)
+tdata = load_json(TRENDING)
+trending_items = tdata.get("coins", [])
+trending_ids = {c["item"]["id"] for c in trending_items}
+
+# ---- filter ----
 filtered = []
-for coin in markets:
-    if coin['symbol'].lower() in stablecoins:
+for c in coins:
+    sym = (c.get("symbol") or "").upper()
+    name = (c.get("name") or "").lower()
+    cid = c.get("id", "")
+    if cid in STABLECOIN_IDS:
         continue
-    if coin['total_volume'] < 1_000_000:  # <$1M volume
+    if sym.startswith(STABLE_PREFIXES):
         continue
-    filtered.append(coin)
+    if "stablecoin" in name:
+        continue
+    vol = c.get("total_volume") or 0
+    if vol < 1_000_000:
+        continue
+    chg = c.get("price_change_percentage_24h_in_currency")
+    if chg is None:
+        continue
+    filtered.append(c)
 
-# Sort by 24h % change (descending for winners, ascending for losers)
-winners = sorted(filtered, key=lambda x: x['price_change_percentage_24h'], reverse=True)[:10]
-losers = sorted(filtered, key=lambda x: x['price_change_percentage_24h'])[:10]
+print(f"markets total={len(coins)} filtered={len(filtered)}")
 
-# Trending
-trending = trending_data['coins'][:7]
+# ---- market pulse (top 100 by mcap after filters; median of top 50) ----
+top100 = sorted(filtered, key=lambda c: c.get("market_cap") or 0, reverse=True)[:100]
+pos = sum(1 for c in top100 if (c.get("price_change_percentage_24h_in_currency") or 0) > 0)
+top50_changes = sorted(
+    (c.get("price_change_percentage_24h_in_currency") or 0) for c in top100[:50]
+)
+med50 = top50_changes[len(top50_changes) // 2] if top50_changes else 0
 
-# Tags calculation
-trending_set = {t['symbol'].lower() for t in trending}
 
-def get_tags(coin, winning_set, trending_set):
+def pct_str(v):
+    return f"{v:+.1f}%"
+
+
+def money_usd(v):
+    if v >= 1e9:
+        s = f"${v/1e9:.2f}B"
+    elif v >= 1e6:
+        s = f"${v/1e6:.1f}M"
+    elif v >= 1e3:
+        s = f"${v/1e3:.0f}k"
+    else:
+        s = f"${v:.2f}"
+    return s.rstrip("0").rstrip(".")
+
+
+def price_str(v):
+    if v is None:
+        return "$?"
+    if v < 0.01:
+        return f"${v:.6f}"
+    return f"${v:,.4g}"
+
+
+# ---- winners / losers ----
+winners = sorted(
+    filtered, key=lambda c: c.get("price_change_percentage_24h_in_currency") or -1e9,
+    reverse=True,
+)[:10]
+losers = sorted(
+    filtered, key=lambda c: c.get("price_change_percentage_24h_in_currency") or 1e9,
+)[:10]
+
+# ---- dedup vs last 2 days logs ----
+recent_text = ""
+for path in sorted(glob.glob(f"{LOG_DIR}/2026-12-1{7,8,9}.md")):
+    try:
+        with open(path) as f:
+            recent_text += f.read() + "\n"
+    except FileNotFoundError:
+        pass
+try:
+    with open(f"{LOG_DIR}/{TODAY}.md") as f:
+        recent_text += f.read() + "\n"
+except FileNotFoundError:
+    pass
+
+
+def appeared_recently(sym, direction):
+    pat = re.compile(rf"{re.escape(sym)}\s*\(([+-]?[\d.]+)%\)")
+    for m in pat.finditer(recent_text):
+        val = float(m.group(1))
+        if direction == "up" and val > 0:
+            return True
+        if direction == "down" and val < 0:
+            return True
+    return False
+
+
+# ---- tags ----
+def tags_for(c):
     tags = []
-    # Handle both field names
-    p24 = coin.get('price_change_percentage_24h_in_currency') or coin.get('price_change_percentage_24h', 0)
-    p7 = coin.get('price_change_percentage_7d_in_currency', 0)
-    rank = coin.get('market_cap_rank', 999)
-    vol = coin.get('total_volume', 0)
-    mcap = coin.get('market_cap', 0)
+    chg24 = c.get("price_change_percentage_24h_in_currency") or 0
+    chg7 = c.get("price_change_percentage_7d_in_currency") or 0
+    mcap = c.get("market_cap") or 0
+    rank = c.get("market_cap_rank") or 9999
+    vol = c.get("total_volume") or 0
+    cid = c.get("id", "")
+    in_trend = cid in trending_ids
 
-    # TRENDING+UP
-    if coin['symbol'].lower() in trending_set and p24 > 0:
-        tags.append('[TRENDING+UP]')
-
-    # TRENDING+DOWN
-    if coin['symbol'].lower() in trending_set and p24 < 0:
-        tags.append('[TRENDING+DOWN]')
-
-    # BREAKOUT
-    if p24 > 15 and p7 > 25:
-        tags.append('[BREAKOUT]')
-
-    # FADE
-    if p24 > 20 and p7 < 0:
-        tags.append('[FADE]')
-
-    # CAPITULATION
-    if p24 < -10 and vol > mcap * 0.25:
-        tags.append('[CAPITULATION]')
-
-    # PUMP-RISK
-    if rank > 150 and p24 > 30:
-        tags.append('[PUMP-RISK]')
-
-    # MICROCAP
+    if in_trend and chg24 > 0:
+        tags.append("TRENDING+UP")
+    if in_trend and chg24 < 0:
+        tags.append("TRENDING+DOWN")
+    if chg24 > 15 and chg7 > 25:
+        tags.append("BREAKOUT")
+    if chg24 > 20 and chg7 < 0:
+        tags.append("FADE")
+    if chg24 < -10 and vol / max(mcap, 1) > 0.25:
+        tags.append("CAPITULATION")
+    if rank > 150 and chg24 > 30:
+        tags.append("PUMP-RISK")
     if mcap < 50_000_000:
-        tags.append('[MICROCAP]')
-
-    # MAJOR
+        tags.append("MICROCAP")
     if rank <= 20:
-        tags.append('[MAJOR]')
+        tags.append("MAJOR")
+    return tags[:2]
 
-    return tags
 
-# Tag winners
-for w in winners:
-    w['tags'] = get_tags(w, set(), trending_set)
+def filter_recent(entries):
+    kept = []
+    for c in entries:
+        sym = c.get("symbol", "").upper()
+        chg = c.get("price_change_percentage_24h_in_currency") or 0
+        direction = "up" if chg > 0 else "down"
+        if appeared_recently(sym, direction):
+            t = tags_for(c)
+            new_tag = any(x in ("PUMP-RISK", "BREAKOUT", "CAPITULATION") for x in t)
+            if not new_tag:
+                print(f"skipping repeat {sym} ({chg:+.1f}%, no new tag)")
+                continue
+        kept.append(c)
+    return kept
 
-# Tag losers
-for l in losers:
-    l['tags'] = get_tags(l, set(), trending_set)
 
-# Trending tags
-for t in trending:
-    t['tags'] = get_tags(t, set(), trending_set)
+winners = filter_recent(winners)
+losers = filter_recent(losers)
 
-# Calculate market pulse
-positive_count = sum(1 for c in filtered[:100] if c['price_change_percentage_24h'] > 0)
-sorted_changes = [c['price_change_percentage_24h'] for c in filtered[:50]]
-median_change = sorted(sorted_changes)[25] if len(sorted_changes) >= 25 else 0
+# ---- notable ----
+notable_dedup = []
+seen_ids = set()
+for c in winners + losers:
+    t = tags_for(c)
+    if any(x in ("TRENDING+UP", "BREAKOUT", "CAPITULATION", "PUMP-RISK") for x in t):
+        if c["id"] in seen_ids:
+            continue
+        seen_ids.add(c["id"])
+        notable_dedup.append((c, t))
 
-pulse_desc = "Broad risk-on" if positive_count > 60 else "Broad risk-off" if positive_count < 40 else "Mixed tape"
 
-print(json.dumps({
-    'winners': winners,
-    'losers': losers,
-    'trending': trending,
-    'pulse': f"{pulse_desc} — {positive_count}/100 top coins are green, median {median_change:+.1f}%",
-    'positive_pct': positive_count,
-    'median_change': median_change
-}, indent=2))
+def fmt_entry(c):
+    sym = c.get("symbol", "").upper()
+    name = c.get("name", "")
+    chg24 = c.get("price_change_percentage_24h_in_currency") or 0
+    chg7 = c.get("price_change_percentage_7d_in_currency") or 0
+    chg1 = c.get("price_change_percentage_1h_in_currency") or 0
+    vol = c.get("total_volume") or 0
+    mcap = c.get("market_cap") or 0
+    rank = c.get("market_cap_rank") or "?"
+    price = c.get("current_price")
+    t = tags_for(c)
+    tagstr = f"[{'] ['.join(t)}]" if t else "[]"
+    return (
+        f"{sym} ({name}) — {price_str(price)}  "
+        f"{pct_str(chg24)} / 7d {pct_str(chg7)} / 1h {pct_str(chg1)}  "
+        f"• {money_usd(vol)} / #{rank}  {tagstr}"
+    )
+
+
+# ---- build message ----
+lines = []
+lines.append(f"*Token Movers — {TODAY}*")
+lines.append("")
+lines.append(
+    f"_Broad {'risk-on' if pos >= 60 else 'risk-off' if pos <= 40 else 'mixed'} "
+    f"tape — {pos}/100 top coins green, median {med50:+.1f}% (top 50)._"
+)
+lines.append("")
+lines.append("*Top Winners (24h)*")
+for i, c in enumerate(winners, 1):
+    lines.append(f"{i}. {fmt_entry(c)}")
+lines.append("")
+lines.append("*Top Losers (24h)*")
+for i, c in enumerate(losers, 1):
+    lines.append(f"{i}. {fmt_entry(c)}")
+lines.append("")
+lines.append("*Trending*")
+for i, item in enumerate(trending_items[:7], 1):
+    it = item["item"]
+    sym = it["symbol"].upper()
+    name = it["name"]
+    rank = it.get("market_cap_rank") or "?"
+    data = it.get("data", {})
+    if not isinstance(data, dict):
+        data = {}
+    price = data.get("price")
+    chg24 = data.get("price_change_percentage_24h", {}).get("usd") if isinstance(data.get("price_change_percentage_24h"), dict) else None
+    chg_str = pct_str(chg24) if chg24 is not None else "n/a"
+    lines.append(f"{i}. {name} ({sym}) — #{rank}, {price_str(price)}, 24h {chg_str}")
+lines.append("")
+
+if notable_dedup:
+    lines.append("*Notable*")
+    for c, t in notable_dedup[:4]:
+        sym = c.get("symbol", "").upper()
+        name = c.get("name", "")
+        chg24 = c.get("price_change_percentage_24h_in_currency") or 0
+        vol = c.get("total_volume") or 0
+        tagstr = ", ".join(t)
+        lines.append(
+            f"• {sym}: {name} up {chg24:+.1f}% on {money_usd(vol)} volume — {tagstr}"
+        )
+    lines.append("")
+
+msg = "\n".join(lines)
+print("---- MESSAGE ----")
+print(msg)
+print("len:", len(msg))
+
+with open(OUT_MD, "w") as f:
+    f.write(msg + "\n")
+
+# ---- log entry ----
+winners_str = ", ".join(
+    f"{c['symbol'].upper()} (+{c.get('price_change_percentage_24h_in_currency') or 0:.1f}%)"
+    for c in winners
+)
+losers_str = ", ".join(
+    f"{c['symbol'].upper()} ({c.get('price_change_percentage_24h_in_currency') or 0:+.1f}%)"
+    for c in losers
+)
+trending_str = ", ".join(it["item"]["symbol"].upper() for it in trending_items[:7])
+notable_str = (
+    "; ".join(f"{c['symbol'].upper()} {', '.join(t)}" for c, t in notable_dedup)
+    if notable_dedup
+    else "none"
+)
+
+log_lines = [
+    "### token-movers",
+    f"- Mode: movers | Source: coingecko | Scope: global",
+    f"- Var: <none>",
+    f"- Pulse: Broad {'risk-on' if pos >= 60 else 'risk-off' if pos <= 40 else 'mixed'} "
+    f"tape — {pos}/100 top coins green, median {med50:+.1f}% (top 50).",
+    f"- Winners: {winners_str}",
+    f"- Losers: {losers_str}",
+    f"- Trending: {trending_str}",
+    f"- Notable: {notable_str}",
+    "",
+]
+
+LOG_OUT = "/home/runner/work/aeon/aeon/tmp/token-movers-log.md"
+with open(LOG_OUT, "w") as f:
+    f.write("\n".join(log_lines) + "\n")
+
+print("---- LOG ----")
+print("\n".join(log_lines))

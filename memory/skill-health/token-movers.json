@@ -1,17 +1,11 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-19T14:57:44Z",
-  "quality_score": 3,
-  "assessment": "Acceptable - correctly reported a genuine CoinGecko overload error (529 codes) and why the report was skipped",
+  "last_analyzed": "2026-12-20T16:25:05Z",
+  "quality_score": 1,
+  "assessment": "The output is just the skill's intent-handling prompt ('Want a deep-dive report on a mover? Reply with a ticker or contract') — no report, analysis, or substantive result was produced; the task was not executed.",
   "flags": [],
   "avg_score": 2.67,
   "history": [
-    {
-      "date": "2026-10-29",
-      "score": 1,
-      "ts": "2026-10-29T16:21:20Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-31",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-19",
       "score": 3,
       "ts": "2026-12-19T14:57:44Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 1,
+      "ts": "2026-12-20T16:25:05Z",
       "harness": "claude"
     }
   ]

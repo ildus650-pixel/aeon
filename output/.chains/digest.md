@@ -1,23 +1,15 @@
-*Digest — December 18, 2026*
+*Digest — 2026-12-20*
 
-_TL;DR: OpenAI adds live video chat to ChatGPT; EFF launches browser extension to remove AI from Google Search; 65,000 healthcare providers' systems offline over security concern; Anthropic voluntarily delays model releases amid Wall Street's bet on acceleration._
+_TL;DR: Iran-linked cyberweapon targets US water systems; five charged for selling security clearances; VMware hypervisor vulnerabilities let attackers execute code on hosts._
 
-1. *OpenAI adds live video chat to ChatGPT*
-   GPT-Live-1.2 model lets users show ChatGPT what's around them via phone camera to get answers based on visual context. Feature enables practical applications like translating menus, identifying spare parts, or getting step-by-step assembly guides. Quip variant available for free users.
-   [https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+1. *Never-before-seen cyberweapon used in US water system attacks*
+   Iran-linked threat group Struvite deployed Turntag malware against internet-exposed Rockwell Automation PLCs, targeting at least 100 water utilities across the US in July 2026 attacks that modified process values without disrupting operations.
+   https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
 
-2. *EFF calls on Google to let everyone turn off AI in Search, launches "Just the Links" extension*
-   EFF introduces free browser extension that blocks AI Overviews entirely on Google and Bing without collecting user data. Organization argues Google's AI integration is self-preferencing from a monopolist and requests granular user control options.
-   [https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+2. *Five charged with selling US security clearances to fed jobseekers for as much as $3500 a pop*
+   A scheme selling security clearance sponsorships allegedly operated for over a year, with 240 people using those clearances for government work, including approximately 180 at the Department of Defense.
+   https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773
 
-3. *AdvancedMD takes healthcare software used by 65,000 providers offline over security concern*
-   Healthcare software platform paused all sign-ins after Wednesday report errors and expects systems to remain offline until end of business December 18. Disruption impacts EHR, e-prescribing, telehealth, scheduling, and billing across 14,000 medical practices.
-   [https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
-
-4. *Anthropic wants to pace AI development. Wall Street is betting on acceleration.*
-   Anthropic CEO Dario Amodei has called for regulation to pace AI development and is voluntarily delaying model releases by at least six weeks. Wall Street analysts project more than $1 trillion in annual revenue by 2031 from companies accelerating AI capabilities.
-   [https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
-
-5. *a16z star Martin Casado on why we shouldn't fear an AI security apocalypse*
-   Casado argues AI security is "a very low risk" and that current AI attacks resemble early internet growing pains like the 1988 Morris Worm. He believes defenders will patch vulnerabilities as they emerge, noting early internet caused tens of billions in damage but we emerged with better systems.
-   [https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+3. *Three critical VMware vulns allow attackers to execute code on the host*
+   VMware ESX hypervisor, Workstation, and Fusion products contain a 9.3-rated SVGA VM escape vulnerability (CVE-2026-149556) and a 9.9-rated Kubernetes flaw (CVE-2026-126533) that together could let an attacker with local VM admin privileges execute code on the host.
+   https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592

@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-18T23:47:45Z",
+  "last_analyzed": "2026-12-20T16:12:18Z",
   "quality_score": 4,
-  "assessment": "Well-structured, verifiable digest with concrete sources and useful signal",
+  "assessment": "Good - substantive, well-structured, useful, and verifiable",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-10-28",
-      "score": 4,
-      "ts": "2026-10-28T19:46:23Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-10-29",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-18",
       "score": 4,
       "ts": "2026-12-18T23:47:45Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 4,
+      "ts": "2026-12-20T16:12:18Z",
       "harness": "claude"
     }
   ]

@@ -1,25 +1,29 @@
-Perfect! The price-alert skill has completed successfully.
+Perfect! The price-alert skill completed successfully. Here's a summary:
 
 ## Summary
 
-**Skill**: price-alert
+**Skill**: price-alert  
+**Date**: 2026-12-21  
+**Token**: WBTC (Wrapped BTC) on Ethereum
 
-**Execution status**: PRICE_ALERT_OK (no gates fired)
+### What Happened
 
-**What happened:**
-- Fetched WBTC price from DexScreener: **$46,351.07**
-- 1h move: **-0.19%** (quiet - below 20% threshold)
-- 24h move: **-1.58%**
-- ATH: **$46,396.66** (unchanged - current price is below ATH)
+1. **Parsed configuration**: Read tracked token from MEMORY.md and state from price-alert-state.json
+2. **Fetched price**: Current WBTC price = $46,073.23 from the deepest Ethereum liquidity pool (Uniswap V3, ~$30.4M liquidity)
+3. **Gates evaluated**:
+   - **ATH gate**: QUIET — price ($46,073.23) < prior ATH ($46,396.66)
+   - **Sharp-move gate**: QUIET — 1h change = +0.33% (threshold is ±20%)
+   - **Target-crossing gate**: SKIP — no targets configured
 
-**Gates evaluated:**
-1. ATH gate: QUIET (price declined from ATH)
-2. Sharp-move gate: QUIET (1h move < 20%)
-3. Target-crossing gate: SKIP (no targets configured)
+4. **Result**: No gates fired → status = `PRICE_ALERT_OK`
 
-**Outcome:**
-- No notifications sent (signal is clean)
-- State file updated with new timestamp
-- Run logged to `memory/logs/2026-12-20.md`
+### Files Modified
 
-The current WBTC price is in a consolidation zone, slightly below the recent ATH. No urgent price events to report today.
+- `memory/topics/price-alert-state.json` — updated `last_run_at` timestamp
+- `memory/logs/2026-12-21.md` — added run log entry
+
+### Notifications
+
+None sent — no gates fired on this run.
+
+**Status**: PRICE_ALERT_OK

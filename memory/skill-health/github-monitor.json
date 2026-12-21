@@ -1,17 +1,13 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-20T11:13:39Z",
+  "last_analyzed": "2026-12-21T09:44:20Z",
   "quality_score": 4,
-  "assessment": "Clear identification and fix for token permission issue with actionable steps",
-  "flags": [],
+  "assessment": "Good - substantive, well-structured, useful, and verifiable",
+  "flags": [
+    "api_error"
+  ],
   "avg_score": 3.67,
   "history": [
-    {
-      "date": "2026-11-06",
-      "score": 4,
-      "ts": "2026-11-06T11:24:44Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-07",
       "score": 5,
@@ -184,6 +180,12 @@
       "date": "2026-12-20",
       "score": 4,
       "ts": "2026-12-20T11:13:39Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-21",
+      "score": 4,
+      "ts": "2026-12-21T09:44:20Z",
       "harness": "claude"
     }
   ]

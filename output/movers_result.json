@@ -1,0 +1,168 @@
+{
+  "filtered_count": 9,
+  "winners": [
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "rank": 10,
+      "price": 65.07,
+      "change_24h": -2.78538,
+      "change_7d": 4.4739,
+      "change_1h": -0.7558,
+      "volume": 630053000,
+      "mcap": 15308948241
+    },
+    {
+      "name": "BNB",
+      "symbol": "BNB",
+      "rank": 5,
+      "price": 437.72,
+      "change_24h": -3.35578,
+      "change_7d": -0.9395,
+      "change_1h": -0.0054,
+      "volume": 325771198,
+      "mcap": 57566153849
+    },
+    {
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "rank": 14,
+      "price": 0.04753555,
+      "change_24h": -4.37219,
+      "change_7d": 2.1326,
+      "change_1h": -0.0254,
+      "volume": 327050029,
+      "mcap": 7472688440
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "price": 44781,
+      "change_24h": -4.37398,
+      "change_7d": -3.6754,
+      "change_1h": -0.0368,
+      "volume": 22049880728,
+      "mcap": 901167872602
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "rank": 2,
+      "price": 1477.72,
+      "change_24h": -4.73946,
+      "change_7d": 2.5913,
+      "change_1h": -0.2897,
+      "volume": 7947450278,
+      "mcap": 180765516668
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP",
+      "rank": 6,
+      "price": 0.748378,
+      "change_24h": -5.03157,
+      "change_7d": -1.4922,
+      "change_1h": 0.1634,
+      "volume": 968984181,
+      "mcap": 47708673609
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "rank": 7,
+      "price": 57.21,
+      "change_24h": -5.15817,
+      "change_7d": 1.0737,
+      "change_1h": 0.1068,
+      "volume": 1795268063,
+      "mcap": 34094475845
+    },
+    {
+      "name": "Cardano",
+      "symbol": "ADA",
+      "rank": 19,
+      "price": 0.125657,
+      "change_24h": -6.07498,
+      "change_7d": 4.1462,
+      "change_1h": 0.1968,
+      "volume": 187364815,
+      "mcap": 4726723875
+    },
+    {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "rank": 11,
+      "price": 619.73,
+      "change_24h": -7.55531,
+      "change_7d": -10.0767,
+      "change_1h": -0.4016,
+      "volume": 280374183,
+      "mcap": 10600818798
+    }
+  ],
+  "losers": [
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "rank": 10,
+      "price": 65.07,
+      "change_24h": -2.78538,
+      "change_7d": 4.4739,
+      "change_1h": -0.7558,
+      "volume": 630053000,
+      "mcap": 15308948241
+    }
+  ],
+  "trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "price": 44781,
+      "change_24h": -4.37398
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "rank": 2,
+      "price": 1477.72,
+      "change_24h": -4.73946
+    },
+    {
+      "name": "Tether",
+      "symbol": "USDT",
+      "rank": 3,
+      "price": 0.999314,
+      "change_24h": -0.02509
+    },
+    {
+      "name": "USDC",
+      "symbol": "USDC",
+      "rank": 4,
+      "price": 0.999666,
+      "change_24h": -0.00899
+    },
+    {
+      "name": "BNB",
+      "symbol": "BNB",
+      "rank": 5,
+      "price": 437.72,
+      "change_24h": -3.35578
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP",
+      "rank": 6,
+      "price": 0.748378,
+      "change_24h": -5.03157
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "rank": 7,
+      "price": 57.21,
+      "change_24h": -5.15817
+    }
+  ]
+}

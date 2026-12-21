@@ -1,17 +1,11 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-20T16:25:05Z",
-  "quality_score": 1,
-  "assessment": "The output is just the skill's intent-handling prompt ('Want a deep-dive report on a mover? Reply with a ticker or contract') — no report, analysis, or substantive result was produced; the task was not executed.",
+  "last_analyzed": "2026-12-21T19:33:58Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured token movers report with clear data organization and verifiable market metrics",
   "flags": [],
   "avg_score": 2.67,
   "history": [
-    {
-      "date": "2026-10-31",
-      "score": 4,
-      "ts": "2026-10-31T22:14:49Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-01",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-20",
       "score": 1,
       "ts": "2026-12-20T16:25:05Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-21",
+      "score": 4,
+      "ts": "2026-12-21T19:33:58Z",
       "harness": "claude"
     }
   ]

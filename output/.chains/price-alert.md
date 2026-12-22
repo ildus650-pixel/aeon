@@ -1,32 +1,9 @@
-## Price Alert Skill — Complete
+ℹ️ WBTC — New ATH — 2026-12-22
 
-### What happened
+*WBTC — New ATH — 2026-12-22*
 
-**Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
+WBTC just printed a new all-time high at $4.715055e4.
+Previous ATH: $4.639666e4 (set 1 day 20 hours ago).
+24h move: +4.97% · 1h move: +3.59%
 
-**Current price**: $44,902.79
-- 1h: +0.35%
-- 24h: -2.29%
-- Deepest pool: Uniswap v3 + WETH (29.36M liquidity)
-
-### Gate evaluation
-
-| Gate | Result | Reason |
-|------|--------|--------|
-| ATH | **Quiet** | Current ($44,902.79) < ATH ($46,396.66) |
-| Sharp-move (±20%) | **Quiet** | |1h| = 0.35% < 20% threshold |
-| Target-crossing | **N/A** | No targets configured |
-
-### Notifications sent
-
-0 (no gates fired)
-
-### Files updated
-
-- `memory/topics/price-alert-state.json` — updated `last_run_at`
-- `memory/logs/2026-12-22.md` — updated price data and gate status
-- `memory/MEMORY.md` — updated Today's Activity entry
-
-### Status
-
-**PRICE_ALERT_OK** — Run completed cleanly, no alerts fired.
+Chart: https://dexscreener.com/ethereum/0x4585fe77225b41b697c938b018e2ac67ac5a20c0

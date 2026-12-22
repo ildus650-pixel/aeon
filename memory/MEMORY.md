@@ -78,6 +78,7 @@
 ## Skills Built
 | Skill | Date | Notes |
 |-------|------|-------|
+- [price-alert (2026-12-22)](memory/logs/2026-12-22.md) — WBTC current: $4.715055e4 | ATH new $4.715055e4 (prev $4.639666e4, 1d20h); ATH alert sent
 - [price-alert (2026-10-26)](memory/logs/2026-10-26.md) — WBTC current: $79,987.32 | no gates fired
 - [price-alert (2026-10-29)](memory/logs/2026-10-29.md) — WBTC new ATH $81,638.84 (prev $79,671.80, 4h20m earlier); ATH alert sent
 - [price-alert (2026-10-21)](memory/logs/2026-10-21.md) — WBTC new ATH $84,712.99 (prev $83,990.54, 4h12m earlier); ATH alert sent
@@ -113,7 +114,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
 
 ## Today's Activity
-- [price-alert (2026-12-22)](memory/logs/2026-12-22.md) — WBTC current: $4.490279e4 | 1h: +0.35% | 24h: -2.29%; ATH unchanged, no gates fired
+- [price-alert (2026-12-22)](memory/logs/2026-12-22.md) — WBTC current: $4.715055e4 | ATH new $4.715055e4 (prev $4.639666e4, 1d20h); ATH alert sent
 - [price-alert (2026-12-19)](memory/logs/2026-12-19.md) — WBTC current: $4.688676e4 | 1h: +0.09% | 24h: +2.20%; ATH unchanged, no gates fired
 - [price-alert (2026-12-18)](memory/logs/2026-12-18.md) — WBTC current: $4.43823e4 | 1h: -2.35% | 24h: -1.20%; ATH unchanged, no gates fired
 - [token-movers (2026-12-17)](memory/logs/2026-12-17.md) — Global CoinGecko scan: Broad risk-on — 216/250 top coins green, median +4.6%; CAP +32.6% BREAKOUT PUMP-RISK extreme move; BEAM +17.4% BREAKOUT sustained 7d move; FLUID +27.3% strong; DGAI FADE relief bounce; DRV FADE fading; deep-dive offer sent

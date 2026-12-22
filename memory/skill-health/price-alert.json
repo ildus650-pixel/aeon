@@ -1,17 +1,13 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-22T08:07:36Z",
+  "last_analyzed": "2026-12-22T21:18:02Z",
   "quality_score": 4,
-  "assessment": "Well-structured and accurate; no gates fired but provided specific, verifiable data and proper state tracking",
-  "flags": [],
+  "assessment": "Substantive, well-structured signal output that provides verifiable data points and verification link",
+  "flags": [
+    "stale_data"
+  ],
   "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-12-10",
-      "score": 4,
-      "ts": "2026-12-10T04:59:54Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-10",
       "score": 4,
@@ -184,6 +180,12 @@
       "date": "2026-12-22",
       "score": 4,
       "ts": "2026-12-22T08:07:36Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-22",
+      "score": 4,
+      "ts": "2026-12-22T21:18:02Z",
       "harness": "claude"
     }
   ]

@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-21T02:30:19Z",
+  "last_analyzed": "2026-12-22T02:03:34Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured, verifiable output that correctly evaluated all gates and reported clean status with specific price and threshold data",
+  "assessment": "Good - substantive, well-structured, useful, and verifiable",
   "flags": [],
   "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-12-09",
-      "score": 4,
-      "ts": "2026-12-09T01:39:00Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-09",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-21",
       "score": 4,
       "ts": "2026-12-21T02:30:19Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-22",
+      "score": 4,
+      "ts": "2026-12-22T02:03:34Z",
       "harness": "claude"
     }
   ]

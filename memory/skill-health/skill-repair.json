@@ -1,12 +1,10 @@
 {
   "skill": "skill-repair",
-  "last_analyzed": "2026-12-09T01:40:49Z",
-  "quality_score": 3,
-  "assessment": "Clear, evidence-backed blocked diagnosis with actionable operator steps, but no repair PR was produced due to the quota limit.",
-  "flags": [
-    "rate_limited"
-  ],
-  "avg_score": 3.68,
+  "last_analyzed": "2026-12-23T20:44:27Z",
+  "quality_score": 4,
+  "assessment": "Substantive diagnostic concluded with operator-required fix (missing secret/API down). Issue tracker updated. Followed exit taxonomy. Risk: low",
+  "flags": [],
+  "avg_score": 3.69,
   "history": [
     {
       "date": "2026-09-21",
@@ -156,6 +154,12 @@
       "date": "2026-12-09",
       "score": 3,
       "ts": "2026-12-09T01:40:49Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-23",
+      "score": 4,
+      "ts": "2026-12-23T20:44:27Z",
       "harness": "claude"
     }
   ]

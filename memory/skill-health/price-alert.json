@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-23T07:47:01Z",
-  "quality_score": 2,
-  "assessment": "Output exists and presents verifiable facts, but is extremely brief and lacks the depth/analysis expected from a completed task. More context (significance, context, next steps) would make this acceptable (3) or good (4).",
+  "last_analyzed": "2026-12-23T15:18:03Z",
+  "quality_score": 4,
+  "assessment": "Substantive, verifiable, and well-structured; no gates fired with clear reasoning.",
   "flags": [],
   "avg_score": 3.8,
   "history": [
-    {
-      "date": "2026-12-12",
-      "score": 4,
-      "ts": "2026-12-12T03:51:15Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-12",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-23",
       "score": 2,
       "ts": "2026-12-23T07:47:01Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-23",
+      "score": 4,
+      "ts": "2026-12-23T15:18:03Z",
       "harness": "claude"
     }
   ]

@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-24 | Digest | Anthropic AI agents, Sam Altman federal agency, Meta glasses ban, Tesla Cybercab |
 | 2026-12-22 | Digest | Microsoft AI labs cybersecurity criticism, Anthropic 3D model release, OpenAI agent identity preservation |
 | 2026-12-20 | Digest | Iran-linked water system attacks, security clearance fraud, VMware hypervisor vulnerabilities |
 | 2026-12-18 | Digest | OpenAI live video chat, EFF AI-removing extension, AdvancedMD healthcare outage, Anthropic model delays |

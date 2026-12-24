@@ -1,21 +1,11 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-23T20:49:07Z",
-  "quality_score": 1,
-  "assessment": "Skill produced no substantive output - just an interactive prompt without any analysis, report, or findings.",
-  "flags": [
-    "empty_output",
-    "low_quality",
-    "generic_content"
-  ],
-  "avg_score": 2.63,
+  "last_analyzed": "2026-12-24T20:35:28Z",
+  "quality_score": 3,
+  "assessment": "Acceptable - skill handled API failure appropriately with verifiable details and proper procedural adherence",
+  "flags": [],
+  "avg_score": 2.67,
   "history": [
-    {
-      "date": "2026-11-03",
-      "score": 2,
-      "ts": "2026-11-03T17:03:38Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-05",
       "score": 4,
@@ -188,6 +178,12 @@
       "date": "2026-12-23",
       "score": 1,
       "ts": "2026-12-23T20:49:07Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-24",
+      "score": 3,
+      "ts": "2026-12-24T20:35:28Z",
       "harness": "claude"
     }
   ]

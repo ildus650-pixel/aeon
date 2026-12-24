@@ -1,10 +1,12 @@
 {
   "skill": "skill-repair",
-  "last_analyzed": "2026-12-23T20:44:27Z",
-  "quality_score": 4,
-  "assessment": "Substantive diagnostic concluded with operator-required fix (missing secret/API down). Issue tracker updated. Followed exit taxonomy. Risk: low",
-  "flags": [],
-  "avg_score": 3.69,
+  "last_analyzed": "2026-12-24T01:10:29Z",
+  "quality_score": 2,
+  "assessment": "skill-repair did not run its repair logic: it reported REPAIR_BLOCKED due to a cooldown on target `digest`, with a diagnosis explanation (gateway 529, operator action required) and suggested overrides. This is a legitimate no-op/blocked outcome rather than empty output, but it provides no repair, no verification, and no actionable fix beyond a pointer to the state file. The explanation is substantive and matches the actual diagnosis, but nothing was accomplished, so it scores low on substance/verifiability.",
+  "flags": [
+    "stale_data"
+  ],
+  "avg_score": 3.63,
   "history": [
     {
       "date": "2026-09-21",
@@ -160,6 +162,12 @@
       "date": "2026-12-23",
       "score": 4,
       "ts": "2026-12-23T20:44:27Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-24",
+      "score": 2,
+      "ts": "2026-12-24T01:10:29Z",
       "harness": "claude"
     }
   ]

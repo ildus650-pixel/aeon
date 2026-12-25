@@ -1,17 +1,13 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-24T20:35:28Z",
-  "quality_score": 3,
-  "assessment": "Acceptable - skill handled API failure appropriately with verifiable details and proper procedural adherence",
-  "flags": [],
-  "avg_score": 2.67,
+  "last_analyzed": "2026-12-25T20:06:37Z",
+  "quality_score": 2,
+  "assessment": "Gracefully handled CoinGecko API outage, but core task blocked by upstream error",
+  "flags": [
+    "api_error"
+  ],
+  "avg_score": 2.6,
   "history": [
-    {
-      "date": "2026-11-05",
-      "score": 4,
-      "ts": "2026-11-05T17:44:48Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-06",
       "score": 4,
@@ -184,6 +180,12 @@
       "date": "2026-12-24",
       "score": 3,
       "ts": "2026-12-24T20:35:28Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-25",
+      "score": 2,
+      "ts": "2026-12-25T20:06:37Z",
       "harness": "claude"
     }
   ]

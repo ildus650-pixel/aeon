@@ -1,5 +1,5 @@
-*skill-repair — REPAIR_BLOCKED*
-
-**Target:** digest
-**Reason:** Cooldown active. `digest` was diagnosed 4h ago (2026-12-23T20:43Z, exit `REPAIR_DIAGNOSED_NO_FIX`) — root cause was Z.AI gateway 529 overload (ISS-1, operator action required, not a skill-code defect) — and 3 open PRs (#10, #11, #13) already target this same error signature. Re-running with nothing changed would loop on the same diagnosis.
-**Override:** delete the `digest` entry from `memory/state/skill-repair-history.json`, or re-dispatch with `var=dry-run:digest` for a diagnosis-only pass that bypasses the cooldown.
+*skill-repair — REPAIR_DIAGNOSED_NO_FIX*
+Target: price-alert
+Root cause: OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, skill-repair, heartbeat). Skill code is working (quality_score=4), but the free-tier limit is being reached.
+Fix: — (requires operator action: upgrade tier, reduce frequency, or switch to Haiku)
+Issue: ISS-8

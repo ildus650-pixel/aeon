@@ -106,6 +106,25 @@ Consistent with repair attempts 2, 3, and 4. The free-tier quota limit is being 
 - Option B: Reduce frequency of price-alert from hourly to 2h in aeon.yml (requires explicit authorization)
 - Option C: Add `model: claude-haiku-4-5-20251001` to price-alert to reduce token consumption (low-risk change)
 
+## Repair attempt 6 — 2026-12-25
+
+**Diagnosis:**
+- 3 consecutive failures in 24h (2026-12-24T20:22:38Z, T14:50:10Z, T07:07:59Z)
+- All failures show same 429 error: "Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day"
+- Skill `last_quality_score: 4` — code is working, issue is purely quota exhaustion
+- Error occurs during Claude RUN execution, not during DexScreener API calls
+- No new code changes since last diagnosis (no commits to price-alert or workflow in last week)
+
+**Root cause:**
+Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, skill-repair, heartbeat). The cumulative token consumption across multiple skills running on the same OpenRouter gateway key exceeds the free-tier limit. Sleep backoff fixes are ineffective because they reduce execution time, not token consumption.
+
+**Exit taxonomy:** `REPAIR_DIAGNOSED_NO_FIX`
+
+**Required operator action:**
+- Option A: Upgrade OpenRouter tier or add credits (billing) — permanent fix
+- Option B: Reduce frequency of price-alert from hourly to 2h in aeon.yml (requires explicit authorization)
+- Option C: Add `model: claude-haiku-4-5-20251001` to price-alert to reduce token consumption (low-risk change)
+
 ## Source status
 
 cron_state=ok | issues_index=ok | gh_runs=ok | gh_logs=ok | git_log=ok | check_runs=ok

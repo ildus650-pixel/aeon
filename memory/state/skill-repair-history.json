@@ -17,6 +17,12 @@
     "issue": "ISS-8",
     "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair). Sleep backoff fixes ineffective — error is from Claude RUN hitting model quota, not DexScreener rate limits. Requires operator action: upgrade tier, reduce frequency, or switch to Haiku."
   },
+  "price-alert": {
+    "last_repair_at": "2026-12-25T12:25:00Z",
+    "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
+    "issue": "ISS-8",
+    "reason": "Consistent 429 errors during Claude RUN (Rate limit exceeded: free-models-per-day). Skill quality_score=4, code working. Requires operator action: upgrade OpenRouter tier, reduce frequency, or switch to Haiku."
+  },
   "skill-repair": {
     "last_repair_at": "2026-10-12T01:05:00Z",
     "exit_code": "REPAIR_DIAGNOSED_NO_FIX",

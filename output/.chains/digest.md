@@ -1,25 +1,33 @@
-ℹ️ Daily Digest — Dec 24, 2026
+*Digest — 2026-12-25*
 
-*Digest — 2026-12-24*
+_TL;DR: Anthropic's inner operations are increasingly autonomous, Coinbase faces a major theft, and cyberattack response calls are surging due to AI-powered hacking._
 
-_TL;DR: Anthropic runs on AI agents, Sam Altman wants a federal AI agency, and Meta's smart glasses face a privacy ban in the Netherlands._
+1. *Anthropic AI agents run the show and humans try to catch up*
+   Anthropic's inner operations are reportedly managed by tens of thousands of AI agents that outpace humans in speed and scale. Employees describe the situation as "trying to wrangle a 10x larger 'shadow company' of AI agents" that handle most operations, raising concerns about control, safety, and whether leadership truly understands the risks.
 
-1. *Inside Anthropic, AI agents run the show while humans try to catch up*
-   Anthropic employs tens of thousands of autonomous agents that handle daily operations, with researchers embedded in the company observing that humans struggle to keep pace. The agents operate independently, executing tasks across the organization.
-   [https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+   Why it matters: If Anthropic's leadership doesn't understand its own shadow company, there's no one left to steer it
 
-2. *Sam Altman proposes a new federal agency for AI safety regulation*
-   OpenAI CEO Sam Altman writes that AI safety "requires the attention of the federal government" and advocates for establishing a new regulatory body to oversee AI development and deployment, citing concerns about rapidly advancing capabilities.
-   [https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+   https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 
-3. *Dutch court bans sale of Meta's internet-connected glasses over privacy risks*
-   The Netherlands' privacy regulator prohibits sales of Meta's "pervert glasses" smart eyewear due to consent issues and the inability to opt out of recording features. The ruling affects devices that continuously record and process video without user control.
-   [https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
+2. *Coinbase confirms $80M+ in corporate crypto theft*
+   A major security breach saw cryptocurrency stolen from Coinbase's corporate funds, though the extent and specifics remain under investigation. The breach represents one of the largest institutional crypto thefts in recent memory and raises questions about the security of major exchanges' internal infrastructure.
 
-4. *Tesla delivers its first Cybercab robotaxi to a private customer*
-   The two-seater autonomous vehicle with no steering wheel or pedals has entered service despite ongoing federal investigations into safety compliance. Delivery marks a milestone for Tesla's autonomous driving push.
-   [https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
+   Why it matters: Even industry leaders with massive security teams aren't immune to sophisticated attacks, and the real impact won't be known until the investigation concludes
 
-5. *Hacker couple stole CEO's business phone number by social engineering carriers*
-   A Florida software CEO had his business phone number transferred to the thieves' SIM card after they convinced a carrier's customer service agent they were the account holders. The attack bypassed PIN requirements, highlighting authentication weaknesses in carrier systems.
-   [https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323](https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323)
+   https://crypto.news/coinbase-confirms-corporate-funds-theft/
+
+3. *Cloudflare reports 3000% jump in cyberattack response calls*
+   Cloudflare logged a "3,000% jump" in cyberattack response calls since December 1, driven by hackers using autonomous AI tools. These AI-powered attacks are accelerating campaigns against both production and non-production environments, with some threats coming from nation-states targeting government systems.
+
+   Why it matters: AI has moved from a research project to a weapon in the cyberarms race, and organizations are struggling to respond at the new pace of threats
+
+   https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+
+4. *Palo Alto Networks acquires Terra Security for $550M*
+   Palo Alto Networks is buying Israeli startup Terra Security to bolster AI security infrastructure. Terra's AI agents stress-test networks and web apps to identify vulnerabilities before malicious actors can exploit them, helping organizations find and fix weaknesses before attackers weaponize them.
+
+   Why it matters: The defense side is hiring AI agents, but so are the attackers — and the price tag signals how expensive AI security will become
+
+   https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+
+*Also worth a glance:* Freenet 1.0 released as decentralized web alternative · Tesla delivers first Cybercab to private customer

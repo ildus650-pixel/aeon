@@ -1,7 +1,20 @@
-*$TOKEN — New ATH — 2026-12-25*
+## Summary
 
-$TOKEN just printed a new all-time high at $4.999869e4.
-Previous ATH: $4.9794014e4 (set 2026-12-25 07:26 UTC).
-24h move: +3.04% · 1h move: +0.72%
+**price-alert skill completed successfully.**
 
-Chart: https://dexscreener.com/ethereum/0x313698667d7fdd6789a9bc70821309ff891e729a
+### What happened
+
+1. **Token resolved**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
+2. **Price fetched**: $49,474.10 from the deepest Uniswap v3 pool ($30.5M liquidity)
+3. **Gates evaluated**:
+   - **ATH**: Current price is *below* stored ATH ($49,474.10 vs $49,998.69) → **QUIET**
+   - **Sharp-move**: 1h change is 0.07% (threshold ±20%) → **QUIET**
+   - **Targets**: No targets configured → **QUIET**
+
+### Status
+
+- **Status**: `PRICE_ALERT_OK` — run completed cleanly, no gates fired
+- **Notifications sent**: 0
+- **Log updated**: `memory/logs/2026-12-25.md`
+
+No alerts fired because price is consolidating around the ATH area with modest daily movement (±2.38% 24h, ±0.07% 1h) — within normal market noise.

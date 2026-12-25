@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-25T14:43:52Z",
+  "last_analyzed": "2026-12-25T20:11:54Z",
   "quality_score": 4,
-  "assessment": "Good - substantive, verifiable ATH alert with specific metrics and link to real chart",
+  "assessment": "Well-structured, substantive output with verifiable data points and clear logic.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-12-14",
-      "score": 4,
-      "ts": "2026-12-14T11:09:02Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-15",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-25",
       "score": 4,
       "ts": "2026-12-25T14:43:52Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-25",
+      "score": 4,
+      "ts": "2026-12-25T20:11:54Z",
       "harness": "claude"
     }
   ]

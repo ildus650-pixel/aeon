@@ -1,25 +1,24 @@
-ℹ️ Priority Brief — 2026-12-25
+Now I have all the context. Let me format the priority brief:
 
-*Priority Brief — 2026-12-25*
+## Priority Brief — 2026-12-25
 
 *Focus today*
-1. Buy OpenRouter credits to lift free-tier quota 50→1000 req/day — why now: fleet-wide success rates stuck at 33-46% since quota exhaustion [ISS-11]
-2. Restore ambient heartbeat branch (aeon.yml var: brief) after 2+ month dark period — why now: P0/P1 fleet checks and status page offline since Oct 2026
-3. Merge PR 27 (OpenRouter quota cut) and PR 26 (token-movers Claude quota) — why now: open rate-limit trims that directly lift fleet reliability
+1. Buy OpenRouter credits to lift free-tier quota 50→1000 req/day — why now: ISS-11 still blocking 4 skills (price-alert, digest, heartbeat, skill-repair) with 39-74% success rates
+2. Merge PR 27 (OpenRouter quota cut) and PR 26 (token-movers quota) — why now: 10 skill-repair PRs open, oldest 10 days, PRs targeted at root cause of ISS-8 and ISS-11
+3. Restore ambient heartbeat branch on 08:00 cron — why now: aeon.yml var: brief has been dark since Oct 2026, hiding fleet health from operator
 
 *Since yesterday*
-- skill-repair: REPAIR_BLOCKED for digest — cooldown hit; ISS-1 Z.AI gateway 529 overload, operator action still required (2026-12-23)
-- digest: RSS-only fallback (CoinGecko 529 errors + XAI API expansion block since Oct 2026)
-- token-movers: COINGECKO_UNAVAILABLE — markets and trending endpoints both returned 529 errors (2026-12-24)
-- price-alert: PRICE_ALERT_OK — WBTC ATH unchanged at $4.700632e4 since 2026-12-23
+- moved: WBTC ATH new $49,794 (set 07:26 UTC) → price-alert fired ATH notification
+- stuck: token-movers still returning 529 CoinGecko errors; same issue as yesterday
+- flagged: ISS-11 (OpenRouter quota exhaustion) persists across 4 skills
 
 *Watch*
-- Circle bets $300M on Variational AI-crypto venture; Zcash jumped to ~$750 and Bitcoin back to ~$47.5k after Anthropic's Claude published cryptography research — implication: AI-crypto research momentum is market-moving, focus #1 stands [The Block, 2026-12-23]
-- Experimental crypto projects ditching decimals so miners train AI models instead of hashes — implication: AI-crypto protocol convergence is deepening; watch for new infrastructure signals [CoinDesk, 2026-12-24]
+- OpenAI's poet AI agents taking political stance — precedent for AI alignment in political discourse
 
 *Running today*
-- price-alert @ hourly UTC
-- github-monitor @ 09:30 UTC
-- token-movers @ 12:00 UTC
-- digest @ 14:00 UTC
-- heartbeat @ 08:00 UTC
+- skill @ 08:00 UTC (already ran)
+- price-alert @ 07:34 UTC, skill-repair @ 06:53 UTC
+
+## Summary
+
+Executed priority brief branch of heartbeat with `var=brief`. Gathered context from MEMORY.md, cron-state.json, yesterday's log, open PRs/issues, and headlines. Identified 3 focus items: (1) Buy OpenRouter credits to fix ISS-11 fleet-wide quota exhaustion, (2) Merge PR 27 & 26 (oldest 10 days) to address rate-limit root causes, (3) Restore ambient heartbeat cron after 2+ month dark period. Logged to memory/logs/2026-12-25.md under `### heartbeat` with `mode: brief` discriminator.

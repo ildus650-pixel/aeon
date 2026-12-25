@@ -1,20 +1,40 @@
+Perfect! The price-alert skill has completed successfully. Let me provide a summary:
+
 ## Summary
 
-**price-alert skill completed successfully.**
+### Completed Steps
 
-### What happened
+**1. Parse var**
+- Empty var → MODE=execute, TARGETS=()
 
-1. **Token resolved**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
-2. **Price fetched**: $49,474.10 from the deepest Uniswap v3 pool ($30.5M liquidity)
-3. **Gates evaluated**:
-   - **ATH**: Current price is *below* stored ATH ($49,474.10 vs $49,998.69) → **QUIET**
-   - **Sharp-move**: 1h change is 0.07% (threshold ±20%) → **QUIET**
-   - **Targets**: No targets configured → **QUIET**
+**2. Resolve tracked token**
+- Contract: `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599`
+- Chain: `ethereum`
+- Token: WBTC (Wrapped BTC)
 
-### Status
+**3. Fetch current price**
+- Deepest liquidity pair (Uniswap v3 WETH): $49,945.069
+- 1h change: +0.13%
+- 24h change: +1.44%
+- Pool URL: https://dexscreener.com/ethereum/0x4585fe77225b41b697c938b018e2ac67ac5a20c0
 
-- **Status**: `PRICE_ALERT_OK` — run completed cleanly, no gates fired
-- **Notifications sent**: 0
-- **Log updated**: `memory/logs/2026-12-25.md`
+**4-6. Evaluate gates**
+- **ATH**: No new ATH ($49,945.069 < $49,998.69 previous)
+- **Sharp-move**: No sharp move (0.13% < 20% threshold)
+- **Targets**: No targets configured
 
-No alerts fired because price is consolidating around the ATH area with modest daily movement (±2.38% 24h, ±0.07% 1h) — within normal market noise.
+**7. Combine verdicts**
+- Status: `PRICE_ALERT_OK` (no gates fired)
+
+**8. Persist state**
+- Updated `last_run_at` timestamp to "2026-12-25T23:44:14Z"
+
+**9. Log**
+- Appended run details to `memory/logs/2026-12-25.md`
+
+### Notifications
+- **Sent**: 0 (no gates fired)
+
+### Files Modified
+- `memory/topics/price-alert-state.json` - updated last_run_at
+- `memory/logs/2026-12-25.md` - added log entry

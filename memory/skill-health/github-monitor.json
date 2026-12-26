@@ -1,17 +1,11 @@
 {
   "skill": "github-monitor",
-  "last_analyzed": "2026-12-23T15:23:55Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured report with verifiable findings; correctly identified and reported a configuration issue without unnecessary noise",
+  "last_analyzed": "2026-12-26T20:49:40Z",
+  "quality_score": 5,
+  "assessment": "Substantive, well-sourced, and clearly verifiable findings with concrete PR details and timestamps",
   "flags": [],
-  "avg_score": 3.7,
+  "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-11-09",
-      "score": 4,
-      "ts": "2026-11-09T16:16:02Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-10",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-23",
       "score": 4,
       "ts": "2026-12-23T15:23:55Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 5,
+      "ts": "2026-12-26T20:49:40Z",
       "harness": "claude"
     }
   ]

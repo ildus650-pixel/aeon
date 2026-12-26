@@ -387,3 +387,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-26,price-alert,claude-sonnet-5,65187,4869,771461,0
 2026-12-26,heartbeat,claude-sonnet-5,930460,16871,18560,0
 2026-12-26,digest,claude-sonnet-5,105095,6612,846930,0
+2026-12-26,github-monitor,claude-sonnet-5,34573,5549,580329,0

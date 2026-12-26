@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-26T05:18:50Z",
-  "quality_score": 3,
-  "assessment": "Acceptable - clean scan with verifiable data but generic and limited scope",
+  "last_analyzed": "2026-12-26T12:03:49Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured run report with verifiable specifics (pool addresses, liquidity, price figures, timestamps) and correct silent-no-alert behavior; no flags warranted.",
   "flags": [],
   "avg_score": 3.67,
   "history": [
-    {
-      "date": "2026-12-17",
-      "score": 4,
-      "ts": "2026-12-17T09:09:51Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-17",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-26",
       "score": 3,
       "ts": "2026-12-26T05:18:50Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 4,
+      "ts": "2026-12-26T12:03:49Z",
       "harness": "claude"
     }
   ]

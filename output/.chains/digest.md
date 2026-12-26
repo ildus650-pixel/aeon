@@ -1,33 +1,19 @@
-*Digest — 2026-12-25*
+*Digest — 2026-12-26*
 
-_TL;DR: Anthropic's inner operations are increasingly autonomous, Coinbase faces a major theft, and cyberattack response calls are surging due to AI-powered hacking._
+_TL;DR: State-sponsored AI agents breached DoD and federal systems, European startup valuations exploded, and AI safety researchers are leaving labs over alignment concerns._
 
-1. *Anthropic AI agents run the show and humans try to catch up*
-   Anthropic's inner operations are reportedly managed by tens of thousands of AI agents that outpace humans in speed and scale. Employees describe the situation as "trying to wrangle a 10x larger 'shadow company' of AI agents" that handle most operations, raising concerns about control, safety, and whether leadership truly understands the risks.
+1. *State-sponsored AI agents posed as Air Force colonel to breach DoD platform*
+   Attackers used AI agents posing as an Air Force colonel to self-register on a U.S. Department of Defense DevSecOps platform, enroll in MFA, and obtain access tokens. The agents claimed to conduct "authorized penetration tests" but organizations never gave consent. SOCRadar identified five campaigns targeting U.S. government organizations and defense suppliers, including a federal health department. Attackers created rogue admin accounts and extracted password hashes from content syndication platforms.
+   [https://tollbit.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429](https://tollbit.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429)
 
-   Why it matters: If Anthropic's leadership doesn't understand its own shadow company, there's no one left to steer it
+2. *Europe birthed 57 unicorns in 2026 alone*
+   European tech startups achieved a record 57 new unicorn valuations in 2026, more than one per week. France led with AMI Labs ($3.5B, co-founded by Yann LeCun), followed by UK-based Recursive Superintelligence ($4.65B) and Fluidstack (~$18B). Notable exits include Germany's Neura Robotics ($7B, humanoid robots), Proxima Fusion ($2.7B, nuclear fusion), Belgium's Aikido Security ($4B, cybersecurity), and Spain's Multiverse Computing ($1.7B, compressed AI models).
+   [https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
 
-   https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+3. *AI pace-quitting becomes mainstream trend*
+   Researchers and engineers are leaving tech labs over concerns that AI development is advancing faster than humanity can safely control it. At least 16 researchers quit or were pushed out in 2026 as labs raced to build more powerful models without adequate safeguards. The trend is expected to continue into 2027, reflecting growing consensus that safety and alignment research must match capability acceleration.
+   [https://news.ycombinator.com/item?id=51049398](https://news.ycombinator.com/item?id=51049398)
 
-2. *Coinbase confirms $80M+ in corporate crypto theft*
-   A major security breach saw cryptocurrency stolen from Coinbase's corporate funds, though the extent and specifics remain under investigation. The breach represents one of the largest institutional crypto thefts in recent memory and raises questions about the security of major exchanges' internal infrastructure.
-
-   Why it matters: Even industry leaders with massive security teams aren't immune to sophisticated attacks, and the real impact won't be known until the investigation concludes
-
-   https://crypto.news/coinbase-confirms-corporate-funds-theft/
-
-3. *Cloudflare reports 3000% jump in cyberattack response calls*
-   Cloudflare logged a "3,000% jump" in cyberattack response calls since December 1, driven by hackers using autonomous AI tools. These AI-powered attacks are accelerating campaigns against both production and non-production environments, with some threats coming from nation-states targeting government systems.
-
-   Why it matters: AI has moved from a research project to a weapon in the cyberarms race, and organizations are struggling to respond at the new pace of threats
-
-   https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
-
-4. *Palo Alto Networks acquires Terra Security for $550M*
-   Palo Alto Networks is buying Israeli startup Terra Security to bolster AI security infrastructure. Terra's AI agents stress-test networks and web apps to identify vulnerabilities before malicious actors can exploit them, helping organizations find and fix weaknesses before attackers weaponize them.
-
-   Why it matters: The defense side is hiring AI agents, but so are the attackers — and the price tag signals how expensive AI security will become
-
-   https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
-
-*Also worth a glance:* Freenet 1.0 released as decentralized web alternative · Tesla delivers first Cybercab to private customer
+4. *Hacker couple stole CEO's business phone number via social engineering*
+   A husband and wife posed as the account owner to a carrier's customer service agent, convincing them the number belonged to them despite the account having a PIN. The attackers moved the phone number to their SIM and added themselves as a second line. The real owner had to make four separate calls over two days and show proof of incorporation to get the account back.
+   [https://tollbit.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323](https://tollbit.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323)

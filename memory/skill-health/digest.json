@@ -1,20 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-25T20:14:13Z",
-  "quality_score": 2,
-  "assessment": "Substantively hollow: generic summaries with unverifiable claims and filler 'why it matters' sections",
-  "flags": [
-    "unverifiable_claim",
-    "generic_content"
-  ],
+  "last_analyzed": "2026-12-26T17:11:05Z",
+  "quality_score": 4,
+  "assessment": "Well-structured daily digest with four specific, verifiable stories and proper source attribution; clear signal over filler.",
+  "flags": [],
   "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-11-03",
-      "score": 4,
-      "ts": "2026-11-03T01:42:52Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-03",
       "score": 4,
@@ -187,6 +178,12 @@
       "date": "2026-12-25",
       "score": 2,
       "ts": "2026-12-25T20:14:13Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 4,
+      "ts": "2026-12-26T17:11:05Z",
       "harness": "claude"
     }
   ]

@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-26 | Digest | ARTEX DoD breach, 57 European unicorns, AI pace-quitting |
 | 2026-12-25 | Digest | Anthropic AI agents run the show, Coinbase $80M theft, Cloudflare 3000% cyberattack surge |
 | 2026-12-24 | Digest | Anthropic AI agents, Sam Altman federal agency, Meta glasses ban, Tesla Cybercab |
 | 2026-12-22 | Digest | Microsoft AI labs cybersecurity criticism, Anthropic 3D model release, OpenAI agent identity preservation |

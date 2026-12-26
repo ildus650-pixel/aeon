@@ -3,7 +3,7 @@
   "chain": "ethereum",
   "ath": {
     "price_usd": 49998.69,
-    "observed_at": "2026-12-25T23:37:00Z",
+    "observed_at": "2026-12-26T20:53:17Z",
     "announced_at": "2026-12-25T23:37:00Z"
   },
   "last_alerts": {
@@ -12,5 +12,5 @@
     "target_hit": null
   },
   "targets": {},
-  "last_run_at": "2026-12-26T11:58:53Z"
+  "last_run_at": "2026-12-26T20:53:17Z"
 }

@@ -1,1 +1,1 @@
-*token-movers — 2026-12-25 — COINGECKO_UNAVAILABLE*\n\nCoinGecko markets and trending endpoints both returned 529 errors after retries. Skipping full movers report.
+I need your approval to run the CoinGecko API fetches. These are the only operations required for this skill run.

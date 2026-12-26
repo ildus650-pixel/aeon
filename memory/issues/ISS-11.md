@@ -178,3 +178,49 @@ To verify when the issue is resolved:
 - gh_logs: ok (error log confirms quota exhaustion)
 - git_log: ok (no code regressions)
 - check_runs: N/A (no associated GitHub check runs)
+
+---
+
+## Repair Attempt — 2026-12-26
+
+**Exit code**: `REPAIR_DIAGNOSED_NO_FIX`
+
+**Target**: github-monitor (var explicitly set)
+
+**Attempted**: 0 (diagnostic only — operator action required)
+
+**Reason**: github-monitor skill failing with OpenRouter free-tier quota exhaustion (429 rate limit). Last failed 2026-12-26T12:21:14Z with consecutive_failures=3, success_rate=0.68, last_quality_score=4. Error signature identical to other fleet skills — same quota exhaustion affecting price-alert, digest, heartbeat, skill-repair. This is the same systemic daily-budget issue documented in ISS-11.
+
+**Systemic classification**: Fleet-wide OpenRouter free-tier quota exhaustion requiring operator action, not a skill code defect. The standard rate-limit playbook (backoff/sleep/fallback) does not apply because this is a hard daily budget (~1000 req/day shared across 5 skills), not a per-request throttle.
+
+**Diagnosis**:
+- cron-state: `consecutive_failures: 3`, `success_rate: 0.68`, `last_quality_score: 4`
+- Last error: Truncated JSON containing `"openrouter/free"` signature indicating free-tier quota exceeded
+- Recent failed runs: 3 within last 48 hours (2026-12-26T11:47:16Z, 2026-12-25T14:33:00Z, 2026-12-25T00:30:56Z)
+- git history: No code changes to github-monitor since 2026-11-21T00:00:00Z (only commit 3a5e546 — hansa cycle, unrelated)
+- skill-repair-history: Already documented as systemic OpenRouter free-tier quota issue affecting 5 skills (ISS-11, ISS-8)
+- quality history: `last_quality_score: 4`, no quality regression
+
+**Error pattern**: Consistent quota errors across all recent runs → **deterministic** (fleet-wide quota exhaustion)
+
+**Regression suspect**: None in github-monitor code since 2026-11-18T10:12:37Z
+
+**Playbook**: `rate-limit` (systemic daily-budget exhaustion) — requires operator action, not code fix. Standard backoff/sleep/fallback doesn't apply because the limit is a hard daily free-tier budget, not a per-request rate limit.
+
+**Recommendations**:
+- Operator action required: upgrade OpenRouter tier, add alternate gateway key (Anthropic, Grok, GLM), or reduce fleet frequency
+- Consider running github-monitor on a non-free tier (e.g., claude-haiku-4-5-20251001) to reduce quota pressure
+- All 5 affected skills (price-alert, digest, heartbeat, skill-repair, github-monitor) will continue to fail until quota is addressed
+
+**To verify when the issue is resolved**:
+1. Wait for OpenRouter free-tier quota to reset (UTC midnight) or operator upgrades tier/adds key
+2. Run skill-repair with `var=github-monitor` after successful run
+3. Verify cron-state `success_rate` improves to >0.5 and `consecutive_failures` resets to 0
+
+**Source status**:
+- cron_state: ok
+- issues_index: ok (ISS-11 exists)
+- gh_runs: ok (3 recent failed runs verified with quota errors)
+- gh_logs: ok (error log confirms quota exhaustion)
+- git_log: ok (no code regressions)
+- check_runs: N/A (no associated GitHub check runs)

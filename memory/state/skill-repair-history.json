@@ -6,10 +6,10 @@
     "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Heartbeat skill failing with openrouter/free quota errors (truncated JSON in last_error). Requires operator action: upgrade tier, reduce fleet frequency, or switch to non-free gateway tier."
   },
   "github-monitor": {
-    "last_repair_at": "2026-11-21T00:00:00Z",
+    "last_repair_at": "2026-12-26T20:47:30Z",
     "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
     "issue": "ISS-11",
-    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). github-monitor skill failing with 429 rate limit (last_failed: 2026-11-20T21:37:17Z, consecutive_failures=5, success_rate=0.72). Requires operator action: upgrade tier, reduce fleet frequency, or switch to non-free gateway tier."
+    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). github-monitor skill failing with 429 rate limit (last_failed: 2026-12-26T12:21:14Z, consecutive_failures=3, success_rate=0.68, last_quality_score=4). Requires operator action: upgrade tier, reduce fleet frequency, or switch to non-free gateway tier."
   },
   "price-alert": {
     "last_repair_at": "2026-10-14T00:00:00Z",

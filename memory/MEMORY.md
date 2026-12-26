@@ -117,6 +117,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 
 ## Today's Activity
 - [token-movers (2026-12-25)](memory/logs/2026-12-25.md) — Global CoinGecko scan: COINGECKO_UNAVAILABLE — both markets and trending endpoints returned 529 errors after retries
+- [price-alert (2026-12-26)](memory/logs/2026-12-26.md) — WBTC current: $4.898488e4 | 1h: +0.14% | 24h: -1.11%; ATH unchanged, no gates fired
 - [price-alert (2026-12-22)](memory/logs/2026-12-22.md) — WBTC current: $4.715055e4 | ATH new $4.715055e4 (prev $4.639666e4, 1d20h); ATH alert sent
 - [price-alert (2026-12-19)](memory/logs/2026-12-19.md) — WBTC current: $4.688676e4 | 1h: +0.09% | 24h: +2.20%; ATH unchanged, no gates fired
 - [price-alert (2026-12-18)](memory/logs/2026-12-18.md) — WBTC current: $4.43823e4 | 1h: -2.35% | 24h: -1.20%; ATH unchanged, no gates fired
@@ -180,6 +181,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-24 2nd run)](memory/logs/2026-11-24.md#token-movers---second-run-2026-11-24-1218-utc) — COINGECKO_UNAVAILABLE: API returned 529 errors on both endpoints
 
 ## Yesterday's Activity
+- [price-alert (2026-12-26)](memory/logs/2026-12-26.md) — WBTC current: $4.898488e4 | 1h: +0.14% | 24h: -1.11%; ATH unchanged, no gates fired
 - [heartbeat (2026-12-17 09:09)](memory/logs/2026-12-17.md) — Priority brief: Buy OpenRouter credits (fleet success rates 33-46%), merge PR 27 & 26 (quota trims), restore ambient heartbeat cron (aeon.yml var: brief), 3 focus items
 - [token-movers (2026-11-19)](memory/logs/2026-11-19.md) — Global CoinGecko scan: Risk-off — 30% of top-100 green, median top-50 −0.7%; ICNT +28.4% [BREAKOUT] (7d +55.6%), BTW +22.2% [FADE]; losers BP −15.7%, PIEVERSE −13% (yesterday's +61% pump faded); VVV only green trending (+0.9%); deep-dive offer sent
 - [price-alert (2026-11-19)](memory/logs/2026-11-19.md) — WBTC current: $6.329018e4 | 1h: ±0.08% | 24h: ±-2.34%; ATH unchanged, no gates fired

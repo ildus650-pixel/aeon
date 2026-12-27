@@ -118,6 +118,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 
 ## Today's Activity
 - [token-movers (2026-12-25)](memory/logs/2026-12-25.md) — Global CoinGecko scan: COINGECKO_UNAVAILABLE — both markets and trending endpoints returned 529 errors after retries
+- [price-alert (2026-12-27)](memory/logs/2026-12-27.md) — WBTC current: $4.936175e4 | 1h: -0.02% | 24h: -0.8%; ATH unchanged, no gates fired
 - [price-alert (2026-12-26)](memory/logs/2026-12-26.md) — WBTC current: $4.898488e4 | 1h: +0.14% | 24h: -1.11%; ATH unchanged, no gates fired
 - [price-alert (2026-12-22)](memory/logs/2026-12-22.md) — WBTC current: $4.715055e4 | ATH new $4.715055e4 (prev $4.639666e4, 1d20h); ATH alert sent
 - [price-alert (2026-12-19)](memory/logs/2026-12-19.md) — WBTC current: $4.688676e4 | 1h: +0.09% | 24h: +2.20%; ATH unchanged, no gates fired

@@ -1,1 +1,1 @@
-I need your approval to run the CoinGecko API fetches. These are the only operations required for this skill run.
+[token-movers::deep-dive] Want a deep-dive report on a mover? Reply with a ticker or contract.

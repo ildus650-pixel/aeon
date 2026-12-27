@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-27T00:13:34Z",
+  "last_analyzed": "2026-12-27T05:53:14Z",
   "quality_score": 4,
-  "assessment": "Completed the price-alert task substantively and verifiably. Correctly fetched DexScreener data, evaluated gates, and logged results. Well-structured, useful output that surfaces signal about WBTC price and gate status.",
+  "assessment": "Solid run: specific, verifiable data with clear gate evaluation and structured output; notifications correctly suppressed on normal days.",
   "flags": [],
   "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-12-18",
-      "score": 4,
-      "ts": "2026-12-18T02:51:12Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-18",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-27",
       "score": 4,
       "ts": "2026-12-27T00:13:34Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-27",
+      "score": 4,
+      "ts": "2026-12-27T05:53:14Z",
       "harness": "claude"
     }
   ]

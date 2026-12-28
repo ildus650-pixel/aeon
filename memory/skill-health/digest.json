@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-26T17:11:05Z",
+  "last_analyzed": "2026-12-28T02:48:06Z",
   "quality_score": 4,
-  "assessment": "Well-structured daily digest with four specific, verifiable stories and proper source attribution; clear signal over filler.",
+  "assessment": "Well-structured, substantive, verifiable news digest with clear source attribution and actionable insights aligned to operator priorities.",
   "flags": [],
   "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-11-03",
-      "score": 4,
-      "ts": "2026-11-03T21:57:42Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-05",
       "score": 1,
@@ -184,6 +178,12 @@
       "date": "2026-12-26",
       "score": 4,
       "ts": "2026-12-26T17:11:05Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-28",
+      "score": 4,
+      "ts": "2026-12-28T02:48:06Z",
       "harness": "claude"
     }
   ]

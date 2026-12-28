@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-28 | Digest | Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks |
 | 2026-12-26 | Digest | ARTEX DoD breach, 57 European unicorns, AI pace-quitting |
 | 2026-12-25 | Digest | Anthropic AI agents run the show, Coinbase $80M theft, Cloudflare 3000% cyberattack surge |
 | 2026-12-24 | Digest | Anthropic AI agents, Sam Altman federal agency, Meta glasses ban, Tesla Cybercab |
@@ -117,6 +118,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
 
 ## Today's Activity
+- [digest (2026-12-28)](memory/logs/2026-12-28.md) — Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks
 - [token-movers (2026-12-25)](memory/logs/2026-12-25.md) — Global CoinGecko scan: COINGECKO_UNAVAILABLE — both markets and trending endpoints returned 529 errors after retries
 - [price-alert (2026-12-27)](memory/logs/2026-12-27.md) — WBTC current: $4.936175e4 | 1h: -0.02% | 24h: -0.8%; ATH unchanged, no gates fired
 - [price-alert (2026-12-27)](memory/logs/2026-12-27.md) — WBTC current: $49201.73 | 1h: 0% | 24h: -0.07%; ATH unchanged, no gates fired

@@ -1,32 +1,33 @@
-Price-alert skill execution complete.
+The price-alert skill run is complete. Here's the summary.
 
-**Run summary:**
-- **Token**: WBTC (0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599) on Ethereum
-- **Current price**: $50,214.49 | 1h: +0.5% | 24h: +1.26%
-- **ATH**: $50,214.49 (set 2026-12-27 20:00 UTC) [NEW]
-- **Sharp-move gate**: QUIET (0.5% < 20% threshold)
-- **Targets evaluated**: none
-- **Verdicts fired**: NONE (ATH suppressed within 4h dedup window)
-- **Notifications sent**: 0
-- **Status**: PRICE_ALERT_OK
+## Execution (price-alert, 2026-12-28)
 
-**What happened:**
-- WBTC printed a new all-time high at $50,214.49, exceeding the previous ATH of $50,047.90
-- The ATH alert was suppressed because the last ATH notification was sent at 2026-12-27T12:35:36Z (approximately 7h 24m ago, still within the 4h dedup window)
-- No sharp-move or target-crossing gates fired
-- State updated with new ATH observation timestamp and last_run_at
+**Step 1 — Var parse:** `${var}` empty → `MODE=execute`, `TARGETS=()`.
+
+**Step 2 — Resolve token:** MEMORY.md "Tracked Token" → WBTC, contract `0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599`, chain `ethereum`. State contract matches → no reset.
+
+**Step 3 — Price fetch (DexScreener):** `curl` returned HTTP 200. Filtered pairs to `chainId == ethereum` and picked the deepest-liquidity pool:
+- Curve pool `0x313698667d7fdd6789a9bc70821309ff891e729a`, liquidity **$36.77M**
+- `priceUsd: $48,860.22`, `h1: -1.29%`, `h24: -0.69%`
+
+**Step 4 — ATH gate:** $48,860.22 < stored ATH $50,214.49 (set 2026-12-27 20:00 UTC) → not a new high. ATH unchanged, no alert.
+
+**Step 5 — Sharp-move gate:** |−1.29|% < 20% → `QUIET`, no alert.
+
+**Step 6 — Target gate:** no operator targets set → nothing to evaluate.
+
+**Step 7 — Verdict:** `OK` → no notification (clean run, no gate fired — consistent with "notify only on signal").
+
+**Step 8 — Persist state:** Atomic write via tmpfile + `jq empty` validation passed; rolling `.bak` kept. Only `last_run_at` advanced to `2026-12-28T02:27:42Z`; ATH/alerts/targets unchanged.
+
+**Step 9 — Log:** Appended to `memory/logs/2026-12-28.md` with status `PRICE_ALERT_OK`.
 
 ## Summary
 
-**Completed:**
-- Read and executed price-alert skill from `skills/price-alert/SKILL.md`
-- Fetched WBTC price from DexScreener API
-- Evaluated ATH, sharp-move, and target-crossing gates
-- Updated `memory/topics/price-alert-state.json` with new ATH observation
-- Appended run log to `memory/logs/2026-12-27.md`
-
-**Files modified:**
-- `memory/topics/price-alert-state.json` — updated ATH observation time and last_run_at
-- `memory/logs/2026-12-27.md` — appended new run entry
-
-**No notifications sent** — this was a clean no-change run; the ATH was observed but suppressed within the 4h dedup window, and no other gates fired.
+- **Verdict:** `PRICE_ALERT_OK` — no gate fired, no notification sent.
+- **Files created/modified:**
+  - `memory/topics/price-alert-state.json` — updated (`last_run_at` advanced; ATH held at $50,214.49)
+  - `memory/topics/price-alert-state.json.bak` — rolling backup of prior state
+  - `memory/logs/2026-12-28.md` — new log file with the price-alert entry
+  - `tmp/dex-wbtc.json` — scratch DexScreener response (non-state scratch)
+- **Follow-ups:** None needed — market quiet (WBTC −1.29% 1h, −0.69% 24h, no ATH, no targets).

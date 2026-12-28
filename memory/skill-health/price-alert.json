@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-27T18:22:48Z",
+  "last_analyzed": "2026-12-28T02:29:03Z",
   "quality_score": 4,
-  "assessment": "Substantive, well-structured output with verifiable price data, correct handling of deduplication, and alignment to correctness priority",
+  "assessment": "Good - substantive, well-structured, useful, and verifiable",
   "flags": [],
-  "avg_score": 3.67,
+  "avg_score": 3.7,
   "history": [
-    {
-      "date": "2026-12-18",
-      "score": 3,
-      "ts": "2026-12-18T20:04:11Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-18",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-27",
       "score": 4,
       "ts": "2026-12-27T18:22:48Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-28",
+      "score": 4,
+      "ts": "2026-12-28T02:29:03Z",
       "harness": "claude"
     }
   ]

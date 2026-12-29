@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-29 | Digest | Brain-computer interfaces merge with AI |
 | 2026-12-28 | Digest | Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks |
 | 2026-12-26 | Digest | ARTEX DoD breach, 57 European unicorns, AI pace-quitting |
 | 2026-12-25 | Digest | Anthropic AI agents run the show, Coinbase $80M theft, Cloudflare 3000% cyberattack surge |

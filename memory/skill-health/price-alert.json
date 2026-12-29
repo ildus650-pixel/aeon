@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2026-12-28T10:32:23Z",
+  "last_analyzed": "2026-12-29T03:29:34Z",
   "quality_score": 4,
-  "assessment": "Clean, specific price monitoring output with verifiable metrics and proper state updates",
+  "assessment": "Substantive, well-structured, verifiable report on price-alert state with no gates fired",
   "flags": [],
-  "avg_score": 3.7,
+  "avg_score": 3.73,
   "history": [
-    {
-      "date": "2026-12-19",
-      "score": 3,
-      "ts": "2026-12-19T02:44:43Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-19",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-28",
       "score": 4,
       "ts": "2026-12-28T10:32:23Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-29",
+      "score": 4,
+      "ts": "2026-12-29T03:29:34Z",
       "harness": "claude"
     }
   ]

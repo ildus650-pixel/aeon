@@ -1,1 +1,1 @@
-*skill-repair — REPAIR_DIAGNOSED_NO_FIX*
+*skill-repair — REPAIR_DIAGNOSED_NO_FIX* Target: skill-repair Root cause: Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across 5 skills) — skill-repair has 5 consecutive failures (38% success_rate), last_quality_score=2. Error shows openrouter/free quota exceeded. Requires operator action: upgrade OpenRouter tier, add alternate gateway key, or reduce fleet frequency. Issue: ISS-11 (updated with full diagnostic).

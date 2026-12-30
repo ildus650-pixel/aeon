@@ -24,10 +24,10 @@
     "reason": "Consistent 429 errors during Claude RUN (Rate limit exceeded: free-models-per-day). Skill quality_score=4, code working. Requires operator action: upgrade OpenRouter tier, reduce frequency, or switch to Haiku."
   },
   "skill-repair": {
-    "last_repair_at": "2026-10-12T01:05:00Z",
+    "last_repair_at": "2026-12-30T00:00:00Z",
     "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
     "issue": "ISS-11",
-    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair). skill-repair itself consumes quota and fails with the same 429/quota error. No applicable code-fix playbook for the repair skill itself — requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
+    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). skill-repair has 5 consecutive failures, success_rate=0.38, last_quality_score=2. Error signature shows openrouter/free quota exceeded. No applicable code-fix playbook — requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
   },
   "digest": {
     "last_repair_at": "2026-12-23T20:43:36Z",

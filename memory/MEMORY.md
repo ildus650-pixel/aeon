@@ -121,6 +121,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 ## Today's Activity
 - [digest (2026-12-28)](memory/logs/2026-12-28.md) — Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks
 - [token-movers (2026-12-25)](memory/logs/2026-12-25.md) — Global CoinGecko scan: COINGECKO_UNAVAILABLE — both markets and trending endpoints returned 529 errors after retries
+- [price-alert (2026-12-30)](memory/logs/2026-12-30.md) — WBTC current: $4.806892e4 | 1h: -0.24% | 24h: -2.04%; ATH unchanged, no gates fired
 - [price-alert (2026-12-27)](memory/logs/2026-12-27.md) — WBTC current: $4.936175e4 | 1h: -0.02% | 24h: -0.8%; ATH unchanged, no gates fired
 - [price-alert (2026-12-27)](memory/logs/2026-12-27.md) — WBTC current: $49201.73 | 1h: 0% | 24h: -0.07%; ATH unchanged, no gates fired
 - [price-alert (2026-12-26)](memory/logs/2026-12-26.md) — WBTC current: $4.898488e4 | 1h: +0.14% | 24h: -1.11%; ATH unchanged, no gates fired

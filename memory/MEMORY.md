@@ -17,6 +17,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-12-30 | Digest | Meta AI story vs reality, Google exfiltration from Gemini testing, Anthropic metadata hoovering, Starlink RCE patch, Hollywood-style cyberattacks |
 | 2026-12-29 | Digest | Brain-computer interfaces merge with AI |
 | 2026-12-28 | Digest | Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks |
 | 2026-12-26 | Digest | ARTEX DoD breach, 57 European unicorns, AI pace-quitting |

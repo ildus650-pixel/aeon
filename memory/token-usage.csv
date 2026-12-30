@@ -399,3 +399,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-29,digest,claude-sonnet-5,631703,17797,1984782,0
 2026-12-29,token-movers,claude-sonnet-5,193911,24595,1770635,0
 2026-12-30,digest,claude-sonnet-5,49722,11940,1933700,0
+2026-12-30,heartbeat,claude-sonnet-5,564146,14601,64,0

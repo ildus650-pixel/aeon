@@ -275,3 +275,38 @@ To verify when the issue is resolved:
 - git_log: ok (no code regressions)
 - check_runs: N/A (no associated GitHub check runs)
 - skill-health: ok (last_quality_score 2, no quality regression)
+
+---
+
+## Repair Attempt — 2026-12-30 (heartbeat)
+
+**Exit code**: `REPAIR_BLOCKED` (preflight cooldown — open PR already pending)
+
+**Target**: heartbeat (var explicitly set)
+
+**Attempted**: 0 (blocked at PREFLIGHT — no PR opened, no skill file edited)
+
+**Reason**: An open PR matching `fix/skill-repair-heartbeat-*` already exists — [PR #22](https://github.com/ildus650-pixel/aeon/pull/22) `fix(heartbeat): add guard check for empty RESEND_API_KEY before email send` (branch `fix/skill-repair-heartbeat-2026-10-07`, opened 2026-10-07). Per the skill-repair idempotency rule, no second heartbeat repair PR may be opened while one is pending.
+
+**Important — PR #22 is stale/superseded**: its fix (preflight guard for empty `RESEND_API_KEY` before the Resend email send) is **already present** in the current `skills/heartbeat/SKILL.md` (the "Preflight: if `$RESEND_API_KEY` is empty/unset … skip the email step entirely" section). The skill kept failing after the guard landed, confirming the guard was not the root cause.
+
+**Current diagnosis** (would have been the dossier had the cooldown not fired):
+- cron-state: `consecutive_failures: 3`, `success_rate: 0.63` (94/149), `last_status: failed`, `last_failed: 2026-12-29T19:12:20Z`, `last_success: 2026-12-28T10:14:24Z`
+- `last_error`: truncated JSON model-provider fragment (`…"total_cost_usd":0,"usage":{"input_tokens":0,…}`) — same signature family as the other ISS-11 skills
+- gh runs: 2 failed runs on 2026-12-29 (52591341782 at 18:58:53Z, 52509776005 at 11:21:32Z), both failing at the workflow "Run" step (the Claude invocation), not at any setup step — consistent with gateway quota, not skill logic
+- git regression check: no commits touching `skills/heartbeat/SKILL.md`, `aeon.yml`, or `scripts/` between last success (2026-12-28) and now — no regression suspect
+- Logs: no heartbeat entries in memory/logs for 2026-12-28/29/30; `memory/skill-health/heartbeat.json` does not exist (skill is `scorable: false`)
+- Category: `rate-limit` (ISS-11) — systemic OpenRouter free-tier daily-budget exhaustion (~1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Backoff/sleep playbooks do not apply to a hard daily budget.
+
+**Recommendations**:
+- Close PR #22 (superseded — its guard is already in SKILL.md) to unblock future `skill-repair var=heartbeat` PRs
+- Re-dispatch with `var=dry-run:heartbeat` to bypass the cooldown and get a diagnostic-only pass
+- Operator action remains the actual fix: add OpenRouter credits (lifts free tier 50→1000 req/day — see MEMORY.md Next Priorities), add an alternate gateway key, or reduce fleet frequency
+
+**Source status**:
+- cron_state: ok
+- issues_index: ok (ISS-11 exists)
+- gh_runs: ok (2 failed heartbeat runs verified on 2026-12-29)
+- gh_logs: ok (failure at "Run" step confirmed)
+- git_log: ok (no regressions in window)
+- check_runs: empty (check-runs API returns 404 for these runs — no annotations available)

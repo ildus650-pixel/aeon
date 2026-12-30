@@ -1,9 +1,10 @@
 {
   "heartbeat": {
-    "last_repair_at": "2026-10-12T07:16:00Z",
-    "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
+    "last_repair_at": "2026-12-30T07:14:45Z",
+    "exit_code": "REPAIR_BLOCKED",
+    "fix_pr": "https://github.com/ildus650-pixel/aeon/pull/22",
     "issue": "ISS-11",
-    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). Heartbeat skill failing with openrouter/free quota errors (truncated JSON in last_error). Requires operator action: upgrade tier, reduce fleet frequency, or switch to non-free gateway tier."
+    "reason": "PREFLIGHT cooldown — open PR #22 (fix/skill-repair-heartbeat-2026-10-07) already pending; its RESEND_API_KEY guard fix is already merged into skills/heartbeat/SKILL.md (line 280), so the PR is stale/superseded. Current heartbeat failure is systemic ISS-11 OpenRouter free-tier quota exhaustion (3 consecutive failures since 2026-12-29T19:12:20Z, success_rate 0.63, last_error truncated JSON model-provider error). No code fix can resolve quota exhaustion; requires operator action: upgrade OpenRouter tier, add alternate gateway key, or reduce fleet frequency."
   },
   "github-monitor": {
     "last_repair_at": "2026-12-26T20:47:30Z",

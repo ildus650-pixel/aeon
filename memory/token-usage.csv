@@ -401,3 +401,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-30,digest,claude-sonnet-5,49722,11940,1933700,0
 2026-12-30,skill-repair,claude-sonnet-5,3144726,36139,16832,0
 2026-12-31,github-monitor,claude-sonnet-5,53539,3999,605279,0
+2026-12-31,token-movers,claude-sonnet-5,365991,9256,664937,0

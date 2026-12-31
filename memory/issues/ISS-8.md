@@ -125,6 +125,27 @@ Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price
 - Option B: Reduce frequency of price-alert from hourly to 2h in aeon.yml (requires explicit authorization)
 - Option C: Add `model: claude-haiku-4-5-20251001` to price-alert to reduce token consumption (low-risk change)
 
+## Repair attempt 7 — 2026-12-31
+
+**Diagnosis:**
+- Manual skill-repair dispatch with `var=price-alert`
+- Target has 5 consecutive failures (consecutive_failures >= 2 in cron-state)
+- last_quality_score: 4 (code working)
+- Last failed: 2026-12-31T17:04:51Z
+- All recent PRs still open (15, 25, 27) — none merged
+- No new code changes or regressions in the last week
+- Same root cause as all prior attempts: OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, skill-repair, heartbeat)
+
+**Root cause:**
+Consistent with Repair attempts 2-6. The free-tier quota limit is being reached collectively by all skills running on the same OpenRouter gateway key. Sleep backoff and frequency reduction fixes are the intended operator actions, but have not been applied yet.
+
+**Exit taxonomy:** `REPAIR_DIAGNOSED_NO_FIX`
+
+**Required operator action:**
+- Option A: Upgrade OpenRouter tier or add credits (billing) — permanent fix
+- Option B: Merge one of the existing open PRs (15, 25, or 27) — PR #27 is most relevant (2-hourly schedule)
+- Option C: Add `model: claude-haiku-4-5-20251001` to price-alert to reduce token consumption (low-risk change)
+
 ## Source status
 
 cron_state=ok | issues_index=ok | gh_runs=ok | gh_logs=ok | git_log=ok | check_runs=ok

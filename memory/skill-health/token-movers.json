@@ -1,19 +1,13 @@
 {
   "skill": "token-movers",
-  "last_analyzed": "2026-12-31T17:00:28Z",
+  "last_analyzed": "2027-01-01T18:58:29Z",
   "quality_score": 1,
-  "assessment": "Empty placeholder response - no substantive output or completed task",
+  "assessment": "Produced only a prompt asking for input, no actual work or results",
   "flags": [
     "empty_output"
   ],
-  "avg_score": 2.33,
+  "avg_score": 2.23,
   "history": [
-    {
-      "date": "2026-11-16",
-      "score": 4,
-      "ts": "2026-11-16T19:53:10Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-17",
       "score": 2,
@@ -186,6 +180,12 @@
       "date": "2026-12-31",
       "score": 1,
       "ts": "2026-12-31T17:00:28Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2027-01-01",
+      "score": 1,
+      "ts": "2027-01-01T18:58:29Z",
       "harness": "claude"
     }
   ]

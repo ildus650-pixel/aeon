@@ -189,6 +189,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-24 2nd run)](memory/logs/2026-11-24.md#token-movers---second-run-2026-11-24-1218-utc) — COINGECKO_UNAVAILABLE: API returned 529 errors on both endpoints
 
 ## Yesterday's Activity
+- [skill-repair (2027-01-01)](memory/logs/2027-01-01.md) — REPAIR_BLOCKED: price-alert cooldown active, OpenRouter free-tier quota exhaustion (ISS-8, ISS-11) requires operator action
 - [price-alert (2026-12-26)](memory/logs/2026-12-26.md) — WBTC current: $4.898488e4 | 1h: +0.14% | 24h: -1.11%; ATH unchanged, no gates fired
 - [heartbeat (2026-12-17 09:09)](memory/logs/2026-12-17.md) — Priority brief: Buy OpenRouter credits (fleet success rates 33-46%), merge PR 27 & 26 (quota trims), restore ambient heartbeat cron (aeon.yml var: brief), 3 focus items
 - [token-movers (2026-11-19)](memory/logs/2026-11-19.md) — Global CoinGecko scan: Risk-off — 30% of top-100 green, median top-50 −0.7%; ICNT +28.4% [BREAKOUT] (7d +55.6%), BTW +22.2% [FADE]; losers BP −15.7%, PIEVERSE −13% (yesterday's +61% pump faded); VVV only green trending (+0.9%); deep-dive offer sent

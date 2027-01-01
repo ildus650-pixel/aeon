@@ -1,15 +1,15 @@
 {
   "heartbeat": {
     "last_dispatch": "2027-01-01T18:45:26Z",
-    "last_status": "dispatched",
+    "last_status": "failed",
     "last_success": "2026-12-31T08:52:32Z",
-    "total_runs": 153,
+    "total_runs": 154,
     "total_successes": 96,
-    "total_failures": 57,
-    "consecutive_failures": 1,
-    "success_rate": 0.63,
-    "last_failed": "2027-01-01T11:09:21Z",
-    "last_error": "de88be\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
+    "total_failures": 58,
+    "consecutive_failures": 2,
+    "success_rate": 0.62,
+    "last_failed": "2027-01-01T18:58:59Z",
+    "last_error": "6c6b67\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "price-alert": {
     "last_status": "dispatched",

@@ -12,17 +12,17 @@
     "last_error": "6c6b67\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "price-alert": {
-    "last_status": "dispatched",
+    "last_status": "failed",
     "last_success": "2027-01-01T03:10:16Z",
-    "total_runs": 399,
+    "total_runs": 400,
     "total_successes": 292,
-    "total_failures": 107,
-    "consecutive_failures": 1,
+    "total_failures": 108,
+    "consecutive_failures": 2,
     "success_rate": 0.73,
     "last_quality_score": 4,
     "last_dispatch": "2027-01-01T18:45:26Z",
-    "last_failed": "2027-01-01T11:12:56Z",
-    "last_error": "094428\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
+    "last_failed": "2027-01-01T19:02:55Z",
+    "last_error": "613941\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "chain:dev-loop": {
     "last_dispatch": "2027-01-01T10:54:22Z",

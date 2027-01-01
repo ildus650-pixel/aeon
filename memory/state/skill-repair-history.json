@@ -31,10 +31,10 @@
     "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). skill-repair has 5 consecutive failures, success_rate=0.38, last_quality_score=2. Error signature shows openrouter/free quota exceeded. No applicable code-fix playbook — requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
   },
   "digest": {
-    "last_repair_at": "2026-12-23T20:43:36Z",
+    "last_repair_at": "2027-01-01T18:52:00Z",
     "exit_code": "REPAIR_DIAGNOSED_NO_FIX",
-    "issue": "ISS-1",
-    "reason": "Gateway overload from Z.AI (api.z.ai returning HTTP 529). Root cause confirmed: transient infrastructure issue, not code defect. Skill code is correct (last quality_score=5), error is consistent across all runs. Requires operator action: add retry/backoff logic to skill, implement gateway failover to alternative provider (e.g., OpenRouter/Anthropic), or upgrade gateway tier. Existing PRs (#10, #11, #13) attempted similar fixes; issue ISS-1 documents diagnosis and recommendations."
+    "issue": "ISS-11",
+    "reason": "Systemic OpenRouter free-tier quota exhaustion (1000 req/day shared across price-alert, digest, heartbeat, skill-repair, github-monitor). digest has 5 consecutive failures, success_rate=0.41, last_quality_score=4, last_success 2026-12-30T00:35:55Z. Error signature shows openrouter/free quota exceeded. Requires operator action: upgrade tier, add alternate gateway key, or reduce fleet frequency."
   },
   "token-movers": {
     "last_repair_at": "2026-09-25T00:00:00Z",

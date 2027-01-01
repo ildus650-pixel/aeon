@@ -1,7 +1,7 @@
 {
   "heartbeat": {
-    "last_dispatch": "2027-01-01T10:54:22Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T18:45:26Z",
+    "last_status": "dispatched",
     "last_success": "2026-12-31T08:52:32Z",
     "total_runs": 153,
     "total_successes": 96,
@@ -12,7 +12,7 @@
     "last_error": "de88be\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "price-alert": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_success": "2027-01-01T03:10:16Z",
     "total_runs": 399,
     "total_successes": 292,
@@ -20,7 +20,7 @@
     "consecutive_failures": 1,
     "success_rate": 0.73,
     "last_quality_score": 4,
-    "last_dispatch": "2027-01-01T10:54:22Z",
+    "last_dispatch": "2027-01-01T18:45:26Z",
     "last_failed": "2027-01-01T11:12:56Z",
     "last_error": "094428\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
@@ -42,8 +42,8 @@
     "last_error": "e7a8d7\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "token-movers": {
-    "last_dispatch": "2026-12-31T16:47:41Z",
-    "last_status": "success",
+    "last_dispatch": "2027-01-01T18:45:26Z",
+    "last_status": "dispatched",
     "last_success": "2026-12-31T17:03:41Z",
     "total_runs": 139,
     "total_successes": 78,
@@ -55,8 +55,8 @@
     "last_error": "bad3e0\",\"total_cost_usd\":0,\"usage\":{\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"s"
   },
   "digest": {
-    "last_dispatch": "2027-01-01T10:54:22Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T18:45:26Z",
+    "last_status": "dispatched",
     "last_failed": "2027-01-01T11:06:34Z",
     "total_runs": 187,
     "total_successes": 76,
@@ -68,8 +68,8 @@
     "last_quality_score": 4
   },
   "skill-repair": {
-    "last_dispatch": "2027-01-01T10:54:22Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T18:45:26Z",
+    "last_status": "dispatched",
     "last_success": "2027-01-01T03:08:24Z",
     "total_runs": 125,
     "total_successes": 48,

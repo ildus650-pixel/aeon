@@ -120,6 +120,7 @@ makes the skill exit silently with `PRICE_ALERT_NO_TOKEN`._
 - [token-movers (2026-11-30)](memory/logs/2026-11-30.md) — Global CoinGecko scan: Wide risk-off — 90/100 top coins red; HYPE +5.47% trending + up with deep liquidity ($927M volume), SOL, BTC, ETH, XRP all trending + up — crypto leaders broadly green, FF deep in the red on 7d -12.5% (Capitulation territory), PYTH 7d -11.7% fading momentum; deep-dive offer sent
 
 ## Today's Activity
+- [skill-repair (2027-01-02)](memory/logs/2027-01-02.md) — REPAIR_BLOCKED: digest cooldown active (last repair 2026-12-31T18:52:00Z, within 24h) and 3 existing open PRs (fix/skill-repair-digest-*)
 - [token-movers (2027-01-01)](memory/logs/2027-01-01.md) — Global CoinGecko scan: Mixed tape with microcap rotation — MAGMA still hot at +51.8% trending, Popcat +17.6% and Fartcoin +20.3% new extreme microcap trending moves; markets endpoint unavailable (529 errors) — trending snapshot only; deep-dive offer sent
 - [price-alert (2027-01-01)](memory/logs/2027-01-01.md) — WBTC current: $49143.46e0 | 1h: 0.0% | 24h: -3.46%; ATH unchanged, no gates fired
 - [digest (2026-12-28)](memory/logs/2026-12-28.md) — Asia-Pacific payment sector AI-assisted attacks, Vodafone 25k customers, North Korean crypto AI hacks

@@ -1,17 +1,11 @@
 {
   "skill": "price-alert",
-  "last_analyzed": "2027-01-02T00:23:30Z",
+  "last_analyzed": "2027-01-02T06:56:18Z",
   "quality_score": 4,
-  "assessment": "High-quality, verifiable monitoring run with clear verdicts, state tracking, and substantive signal (no alerts triggered, specific conditions checked).",
+  "assessment": "Substantive, well-structured, useful, and verifiable analysis of tracked token price with all gates evaluated cleanly",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-12-20",
-      "score": 4,
-      "ts": "2026-12-20T05:37:32Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-20",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2027-01-02",
       "score": 4,
       "ts": "2027-01-02T00:23:30Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2027-01-02",
+      "score": 4,
+      "ts": "2027-01-02T06:56:18Z",
       "harness": "claude"
     }
   ]
